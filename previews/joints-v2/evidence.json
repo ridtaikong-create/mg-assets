@@ -114,8 +114,8 @@
   "sourceFileHashes": {
     "pose-preview.js": "41d406be9701833e515c8b80f91127560084031b0464aba06c0b22a1f343573f",
     "rig-review.js": "fcceb82a1e8386bcb950f76a2e43eb22303c8f88599f3cb002d1deecbf425d4f",
-    "registry/male-v2.asset.json": "5daabf3f41578674aeebf2f71e93cc64d84f644580eeeeace3227f3714f071f7",
-    "registry/female-v2.asset.json": "f65b0cbccae557d916793aa45d42c631db908990ac5f81d1a11d9d2ce4ef2e9a"
+    "registry/male-v2.asset.json": "d86c4b2a4e468ad38e1c088dd1ead22863fa9553527f6dd722aa041c502d17a3",
+    "registry/female-v2.asset.json": "9d94004a9cbe7689d53d93a59905e8f2ce40109f05387d3d0a6a0b6009639063"
   },
   "previews": {
     "previews/joints-v2/female-contact.png": "4f9733895b6b1e8ba4df505acebe6c658d06ef1d22601bd019d576bbc4fedeec",

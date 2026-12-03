@@ -680,8 +680,8 @@
     {
       "id": "phone-grip",
       "position": [
-        553.66,
-        426.95
+        598.26,
+        389.34999999999997
       ],
       "pose": "phone",
       "space": "asset-canvas"
@@ -981,6 +981,25 @@
         338
       ],
       "space": "sourceRect-local"
+    },
+    {
+      "id": "phone.grip",
+      "layer": "phone",
+      "position": [
+        72.0,
+        154.79999999999998
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "hand-grip.contact",
+      "layer": "hand-grip",
+      "position": [
+        169.625,
+        140.71599999999995
+      ],
+      "space": "sourceRect-local",
+      "pose": "phone"
     }
   ],
   "states": [
@@ -2121,7 +2140,20 @@
         "calf-l": 150.0,
         "calf-r": 150.0
       },
-      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths."
+      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths.",
+      "bindingHints": [
+        {
+          "instanceId": "phone-1",
+          "sourceAnchor": "phone.grip",
+          "targetInstance": "right-hand",
+          "targetAnchor": "hand-grip.contact",
+          "worldContact": [
+            598.26,
+            389.34999999999997
+          ],
+          "status": "precalculated-preview-binding"
+        }
+      ]
     }
   },
   "geometry": {
