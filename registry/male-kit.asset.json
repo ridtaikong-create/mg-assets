@@ -18,8 +18,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        150,
+        360
       ],
       "z": 0
     },
@@ -33,8 +33,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        156,
+        270
       ],
       "z": 1
     },
@@ -48,8 +48,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        156,
+        270
       ],
       "z": 2
     },
@@ -63,8 +63,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        156,
+        220
       ],
       "z": 3
     },
@@ -78,7 +78,7 @@
         418
       ],
       "pivot": [
-        156.75,
+        156,
         40
       ],
       "z": 4
@@ -93,8 +93,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        155,
+        60
       ],
       "z": 5
     },
@@ -108,8 +108,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        156,
+        60
       ],
       "z": 6
     },
@@ -123,8 +123,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        140,
+        55
       ],
       "z": 7
     },
@@ -138,8 +138,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        155,
+        45
       ],
       "z": 8
     },
@@ -153,8 +153,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        145,
+        50
       ],
       "z": 9
     },
@@ -168,8 +168,8 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        120,
+        160
       ],
       "z": 10
     },
@@ -183,108 +183,201 @@
         418
       ],
       "pivot": [
-        156.75,
-        40
+        156,
+        220
       ],
       "z": 11
     }
   ],
   "anchors": [
     {
-      "id": "head-root",
+      "id": "head.neck",
       "layer": "head",
       "position": [
-        156.75,
-        40
-      ]
+        150,
+        360
+      ],
+      "precision": "visual-estimate"
     },
     {
-      "id": "hair-back-root",
+      "id": "hair-back.head-fit",
       "layer": "hair-back",
       "position": [
-        156.75,
-        40
-      ]
+        156,
+        270
+      ],
+      "precision": "visual-estimate"
     },
     {
-      "id": "hair-front-root",
+      "id": "hair-front.head-fit",
       "layer": "hair-front",
       "position": [
-        156.75,
-        40
-      ]
+        156,
+        270
+      ],
+      "precision": "visual-estimate"
     },
     {
-      "id": "face-calm-root",
+      "id": "face-calm.face-fit",
       "layer": "face-calm",
       "position": [
-        156.75,
-        40
-      ]
+        156,
+        220
+      ],
+      "precision": "visual-estimate"
     },
     {
-      "id": "torso-root",
-      "layer": "torso",
-      "position": [
-        156.75,
-        40
-      ]
-    },
-    {
-      "id": "upper-arm-root",
-      "layer": "upper-arm",
-      "position": [
-        156.75,
-        40
-      ]
-    },
-    {
-      "id": "forearm-root",
-      "layer": "forearm",
-      "position": [
-        156.75,
-        40
-      ]
-    },
-    {
-      "id": "hand-root",
-      "layer": "hand",
-      "position": [
-        156.75,
-        40
-      ]
-    },
-    {
-      "id": "thigh-root",
-      "layer": "thigh",
-      "position": [
-        156.75,
-        40
-      ]
-    },
-    {
-      "id": "calf-root",
-      "layer": "calf",
-      "position": [
-        156.75,
-        40
-      ]
-    },
-    {
-      "id": "shoe-root",
-      "layer": "shoe",
-      "position": [
-        156.75,
-        40
-      ]
-    },
-    {
-      "id": "face-sad-root",
+      "id": "face-sad.face-fit",
       "layer": "face-sad",
       "position": [
-        156.75,
+        156,
+        220
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.neck",
+      "layer": "torso",
+      "position": [
+        156,
         40
-      ]
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.shoulder-left",
+      "layer": "torso",
+      "position": [
+        60,
+        80
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.shoulder-right",
+      "layer": "torso",
+      "position": [
+        250,
+        80
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.hip",
+      "layer": "torso",
+      "position": [
+        156,
+        340
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "upper-arm.shoulder",
+      "layer": "upper-arm",
+      "position": [
+        155,
+        60
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "upper-arm.elbow",
+      "layer": "upper-arm",
+      "position": [
+        155,
+        340
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "forearm.elbow",
+      "layer": "forearm",
+      "position": [
+        156,
+        60
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "forearm.wrist",
+      "layer": "forearm",
+      "position": [
+        156,
+        330
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hand.wrist",
+      "layer": "hand",
+      "position": [
+        140,
+        55
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hand.grip",
+      "layer": "hand",
+      "position": [
+        180,
+        220
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "thigh.hip",
+      "layer": "thigh",
+      "position": [
+        155,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "thigh.knee",
+      "layer": "thigh",
+      "position": [
+        155,
+        350
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "calf.knee",
+      "layer": "calf",
+      "position": [
+        145,
+        50
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "calf.ankle",
+      "layer": "calf",
+      "position": [
+        130,
+        355
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "shoe.ankle",
+      "layer": "shoe",
+      "position": [
+        120,
+        160
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "shoe.ground",
+      "layer": "shoe",
+      "position": [
+        180,
+        300
+      ],
+      "precision": "visual-estimate"
     }
   ],
   "states": [
@@ -332,43 +425,86 @@
       "id": "neck",
       "parentPart": "torso",
       "childPart": "head",
-      "status": "needs-calibration"
+      "status": "needs-calibration",
+      "parentAnchor": "torso.neck",
+      "childAnchor": "head.neck",
+      "rotationRangeDegrees": [
+        -20,
+        20
+      ]
     },
     {
       "id": "shoulder",
       "parentPart": "torso",
       "childPart": "upper-arm",
-      "status": "needs-calibration"
+      "status": "needs-calibration",
+      "parentAnchor": "torso.shoulder-right",
+      "childAnchor": "upper-arm.shoulder",
+      "rotationRangeDegrees": [
+        -60,
+        90
+      ]
     },
     {
       "id": "elbow",
       "parentPart": "upper-arm",
       "childPart": "forearm",
-      "status": "needs-calibration"
+      "status": "needs-calibration",
+      "parentAnchor": "upper-arm.elbow",
+      "childAnchor": "forearm.elbow",
+      "rotationRangeDegrees": [
+        0,
+        120
+      ]
     },
     {
       "id": "wrist",
       "parentPart": "forearm",
       "childPart": "hand",
-      "status": "needs-calibration"
+      "status": "needs-calibration",
+      "parentAnchor": "forearm.wrist",
+      "childAnchor": "hand.wrist",
+      "rotationRangeDegrees": [
+        -35,
+        35
+      ]
     },
     {
       "id": "hip",
       "parentPart": "torso",
       "childPart": "thigh",
-      "status": "needs-calibration"
+      "status": "needs-calibration",
+      "parentAnchor": "torso.hip",
+      "childAnchor": "thigh.hip",
+      "rotationRangeDegrees": [
+        -80,
+        45
+      ]
     },
     {
       "id": "knee",
       "parentPart": "thigh",
       "childPart": "calf",
-      "status": "needs-calibration"
+      "status": "needs-calibration",
+      "parentAnchor": "thigh.knee",
+      "childAnchor": "calf.knee",
+      "rotationRangeDegrees": [
+        0,
+        120
+      ]
     },
     {
       "id": "ankle",
       "parentPart": "calf",
       "childPart": "shoe",
-      "status": "needs-calibration"
+      "status": "needs-calibration",
+      "parentAnchor": "calf.ankle",
+      "childAnchor": "shoe.ankle",
+      "rotationRangeDegrees": [
+        -20,
+        25
+      ]
     }
-  ]
+  ],
+  "anchorCalibration": "Anchors are visual estimates in sourceRect-local pixels. Validate overlap and natural bone lengths before production."
 }
