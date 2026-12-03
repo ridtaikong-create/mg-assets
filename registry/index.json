@@ -2,6 +2,48 @@
   "protocolVersion": "0.1.0",
   "assets": [
     {
+      "id": "char.female.separated-kit",
+      "name": "女主 · 独立部件原画",
+      "category": "characters",
+      "tags": [
+        "女主",
+        "拆件",
+        "盘发",
+        "手部",
+        "鞋",
+        "表情"
+      ],
+      "preview": {
+        "path": "assets/characters/female-atlas.png"
+      },
+      "status": "experimental",
+      "manifest": "registry/female-kit.asset.json"
+    },
+    {
+      "id": "char.female.terracotta.3q",
+      "name": "女主 · 赭橙开衫",
+      "category": "characters",
+      "tags": [
+        "女主",
+        "盘发",
+        "针织开衫",
+        "站立",
+        "平静",
+        "低落"
+      ],
+      "preview": {
+        "path": "assets/characters/female-atlas.png",
+        "sourceRect": [
+          627.0,
+          836.0,
+          313.5,
+          418.0
+        ]
+      },
+      "status": "experimental",
+      "manifest": "registry/female.asset.json"
+    },
+    {
       "id": "env.sunlight.soft",
       "name": "柔和日光 · 独立叠加",
       "category": "environment",

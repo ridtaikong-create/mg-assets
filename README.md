@@ -21,6 +21,7 @@ python3 -m http.server 3000 --bind 0.0.0.0
 - [美术规范](docs/art-direction.md)
 - [资产协议](docs/protocol.md)
 - [来源与授权](docs/licenses.md)
+- [女主资产说明](docs/female-character.md)
 - [扩充计划](docs/roadmap.md)
 
 ## 固定版本引用

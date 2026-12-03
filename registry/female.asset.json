@@ -1,0 +1,555 @@
+{
+  "id": "char.female.terracotta.3q",
+  "name": "女主 · 赭橙开衫",
+  "category": "characters",
+  "format": "png-atlas",
+  "dimensions": [
+    600,
+    1000
+  ],
+  "layers": [
+    {
+      "id": "torso",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        940.5,
+        0.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        300,
+        280
+      ],
+      "pivot": [
+        156,
+        45
+      ],
+      "scale": 0.7,
+      "parent": null,
+      "z": 4,
+      "mirrored": false
+    },
+    {
+      "id": "head",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        627.0,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        45
+      ],
+      "pivot": [
+        160,
+        390
+      ],
+      "scale": 0.34,
+      "parent": "torso",
+      "z": 6,
+      "mirrored": false
+    },
+    {
+      "id": "upper-arm-l",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        0.0,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        -72,
+        40
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "scale": 0.34,
+      "parent": "torso",
+      "z": 3,
+      "mirrored": true
+    },
+    {
+      "id": "forearm-l",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        313.5,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        112
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "scale": 0.32,
+      "parent": "upper-arm-l",
+      "z": 3,
+      "mirrored": true
+    },
+    {
+      "id": "hand-l",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        627.0,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        98
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "scale": 0.22,
+      "parent": "forearm-l",
+      "z": 4,
+      "mirrored": true
+    },
+    {
+      "id": "thigh-l",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        940.5,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        -38.25,
+        225
+      ],
+      "pivot": [
+        160,
+        25
+      ],
+      "scale": 0.5,
+      "parent": "torso",
+      "z": 0,
+      "mirrored": true
+    },
+    {
+      "id": "calf-l",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        0.0,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        160
+      ],
+      "pivot": [
+        150,
+        40
+      ],
+      "scale": 0.5,
+      "parent": "thigh-l",
+      "z": 1,
+      "mirrored": true
+    },
+    {
+      "id": "foot-l",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        313.5,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        158
+      ],
+      "pivot": [
+        190,
+        160
+      ],
+      "scale": 0.34,
+      "parent": "calf-l",
+      "z": 2,
+      "mirrored": false
+    },
+    {
+      "id": "upper-arm-r",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        0.0,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        72,
+        40
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "scale": 0.34,
+      "parent": "torso",
+      "z": 3,
+      "mirrored": false
+    },
+    {
+      "id": "forearm-r",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        313.5,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        112
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "scale": 0.32,
+      "parent": "upper-arm-r",
+      "z": 8,
+      "mirrored": false
+    },
+    {
+      "id": "hand-r",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        627.0,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        98
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "scale": 0.22,
+      "parent": "forearm-r",
+      "z": 9,
+      "mirrored": false
+    },
+    {
+      "id": "thigh-r",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        940.5,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        38.25,
+        225
+      ],
+      "pivot": [
+        160,
+        25
+      ],
+      "scale": 0.5,
+      "parent": "torso",
+      "z": 0,
+      "mirrored": false
+    },
+    {
+      "id": "calf-r",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        0.0,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        160
+      ],
+      "pivot": [
+        150,
+        40
+      ],
+      "scale": 0.5,
+      "parent": "thigh-r",
+      "z": 1,
+      "mirrored": false
+    },
+    {
+      "id": "foot-r",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        313.5,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "position": [
+        0,
+        158
+      ],
+      "pivot": [
+        190,
+        160
+      ],
+      "scale": 0.34,
+      "parent": "calf-r",
+      "z": 2,
+      "mirrored": true
+    }
+  ],
+  "anchors": [
+    {
+      "id": "neck",
+      "layer": "torso",
+      "position": [
+        156,
+        109
+      ]
+    },
+    {
+      "id": "pelvis",
+      "position": [
+        300,
+        505
+      ]
+    },
+    {
+      "id": "ground",
+      "position": [
+        300,
+        865
+      ]
+    },
+    {
+      "id": "phone-grip",
+      "layer": "hand-r",
+      "position": [
+        165,
+        200
+      ]
+    },
+    {
+      "id": "shoulder-l",
+      "layer": "upper-arm-l",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "elbow-l",
+      "layer": "forearm-l",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "wrist-l",
+      "layer": "hand-l",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hip-l",
+      "layer": "thigh-l",
+      "position": [
+        160,
+        25
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "knee-l",
+      "layer": "calf-l",
+      "position": [
+        150,
+        40
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "ankle-l",
+      "layer": "foot-l",
+      "position": [
+        190,
+        160
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "shoulder-r",
+      "layer": "upper-arm-r",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "elbow-r",
+      "layer": "forearm-r",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "wrist-r",
+      "layer": "hand-r",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hip-r",
+      "layer": "thigh-r",
+      "position": [
+        160,
+        25
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "knee-r",
+      "layer": "calf-r",
+      "position": [
+        150,
+        40
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "ankle-r",
+      "layer": "foot-r",
+      "position": [
+        190,
+        160
+      ],
+      "precision": "visual-estimate"
+    }
+  ],
+  "states": [
+    "calm",
+    "sad",
+    "arm-study"
+  ],
+  "preview": {
+    "path": "assets/characters/female-atlas.png",
+    "sourceRect": [
+      627.0,
+      836.0,
+      313.5,
+      418.0
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/characters/female-atlas.png",
+      "sha256": "3208076c75d9880c4e2e8c7cc66564ded7413d354d99b93ebb11bf24c41ebef4"
+    }
+  ],
+  "tags": [
+    "女主",
+    "盘发",
+    "针织开衫",
+    "站立",
+    "平静",
+    "低落"
+  ],
+  "view": "three-quarter",
+  "compatibleAssets": [
+    "char.male.olive.3q",
+    "scene.park.autumn",
+    "prop.phone.blank"
+  ],
+  "version": "0.1.0",
+  "status": "experimental",
+  "source": "generated-female-2026-12-03",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  },
+  "limitations": [
+    "头部表情整合预览，眉眼嘴尚未分别拆件",
+    "左右四肢暂共用镜像美术",
+    "身体正面与头部四分之三视角组合，转面仍待校准",
+    "关节位置为视觉估算，复杂动作未验收",
+    "肩膝拼接和衣袖遮挡仍需美术精修"
+  ],
+  "animation": {
+    "duration": 2.4,
+    "tracks": [
+      {
+        "layer": "forearm-r",
+        "property": "rotation",
+        "keyframes": [
+          [
+            0,
+            0
+          ],
+          [
+            1.2,
+            -22
+          ],
+          [
+            2.4,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "expressions": {
+    "calm": {
+      "name": "平静",
+      "sourceRect": [
+        627.0,
+        836.0,
+        313.5,
+        418.0
+      ]
+    },
+    "sad": {
+      "name": "低落",
+      "sourceRect": [
+        940.5,
+        836.0,
+        313.5,
+        418.0
+      ]
+    }
+  }
+}

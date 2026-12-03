@@ -28,6 +28,7 @@ async function thumbnail(canvas, preview) {
   cropDraw(canvas.getContext('2d'), image, rect, (canvas.width - width) / 2, (canvas.height - height) / 2, width, height);
 }
 const labels = {all:'全部素材',characters:'人物',scenes:'场景',environment:'环境',furniture:'家具',props:'道具',actions:'动作'};
+let expression = 'calm';
 let entries = [], category = 'all', selected = null, rotation = 0, showAnchors = false, playing = false, frame = 0;
 function filteredEntries() {
   const term = $('search').value.trim().toLowerCase();
@@ -74,13 +75,14 @@ async function drawDetail() {
     const pose = positions.get(layer.id); const scale = layer.scale;
     ctx.save(); ctx.translate(pose.x,pose.y); ctx.rotate(pose.angle);
     ctx.scale(layer.mirrored ? -scale : scale,scale);
-    cropDraw(ctx,image,layer.sourceRect,-layer.pivot[0],-layer.pivot[1],layer.sourceRect[2],layer.sourceRect[3]); ctx.restore();
+    const rect = layer.id === 'head' && asset.expressions ? asset.expressions[expression].sourceRect : layer.sourceRect;
+    cropDraw(ctx,image,rect,-layer.pivot[0],-layer.pivot[1],rect[2],rect[3]); ctx.restore();
     if (showAnchors) { ctx.beginPath(); ctx.arc(pose.x,pose.y,5,0,Math.PI*2);ctx.fillStyle='#b24f3c';ctx.fill();ctx.fillText(layer.id,pose.x+10,pose.y); }
   }
 }
 async function openDetail(entry) {
   try {
-    selected = await manifest(entry); rotation = 0; playing = false; cancelAnimationFrame(frame);
+    selected = await manifest(entry); expression = 'calm'; showAnchors = false; rotation = 0; playing = false; cancelAnimationFrame(frame);
     $('assetId').textContent = entry.id; $('assetName').textContent = entry.name;
     $('assetMeta').textContent = `${selected.view} · ${selected.dimensions.join(' × ')} px · ${selected.format}`;
     $('assetInfo').textContent = JSON.stringify({states:selected.states,anchors:selected.anchors,limitations:selected.limitations,license:selected.license},null,2);
@@ -97,6 +99,15 @@ async function openDetail(entry) {
         function tick(now) { if (!playing) return; rotation = -11 + 11*Math.cos((now-start)/2400*Math.PI*2);drawDetail();frame = requestAnimationFrame(tick); }
         frame = requestAnimationFrame(tick);
       };
+    }
+    if (selected.expressions) {
+      const label = document.createElement('label'); label.textContent = '表情';
+      const select = document.createElement('select'); select.id = 'expression';
+      for (const [key, variant] of Object.entries(selected.expressions)) {
+        const option = document.createElement('option'); option.value = key; option.textContent = variant.name; select.append(option);
+      }
+      select.onchange = () => { expression = select.value; drawDetail(); };
+      label.append(select); $('assetControls').append(label);
     }
     if (selected.category === 'characters' && !selected.animation) {
       const label = document.createElement('label'); label.textContent = '检查独立图层';
