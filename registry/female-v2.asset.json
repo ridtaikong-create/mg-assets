@@ -2249,16 +2249,16 @@
       },
       {
         "id": "upper-arm-l",
-        "parentId": null,
+        "parentId": "spine",
         "startJoint": "shoulder-l",
         "endJoint": "elbow-l",
         "length": 129.36,
         "bind": {
           "position": [
-            309.02,
-            313.26
+            221.74,
+            -90.98
           ],
-          "rotation": 98.795,
+          "rotation": 188.795,
           "scale": [
             1,
             1
@@ -2268,7 +2268,7 @@
             0
           ]
         },
-        "bindSpace": "asset-canvas"
+        "bindSpace": "parent-bone-local"
       },
       {
         "id": "forearm-l",
@@ -2295,16 +2295,16 @@
       },
       {
         "id": "upper-arm-r",
-        "parentId": null,
+        "parentId": "spine",
         "startJoint": "shoulder-r",
         "endJoint": "elbow-r",
         "length": 129.28,
         "bind": {
           "position": [
-            490.42,
-            313.26
+            221.74,
+            90.42
           ],
-          "rotation": 81.454,
+          "rotation": 171.454,
           "scale": [
             1,
             1
@@ -2314,7 +2314,7 @@
             0
           ]
         },
-        "bindSpace": "asset-canvas"
+        "bindSpace": "parent-bone-local"
       },
       {
         "id": "forearm-r",
@@ -2341,16 +2341,16 @@
       },
       {
         "id": "thigh-l",
-        "parentId": null,
+        "parentId": "spine",
         "startJoint": "hip-l",
         "endJoint": "knee-l",
         "length": 160.08,
         "bind": {
           "position": [
-            365,
-            540
+            -5.0,
+            -35.0
           ],
-          "rotation": 91.79,
+          "rotation": 181.79,
           "scale": [
             1,
             1
@@ -2360,7 +2360,7 @@
             0
           ]
         },
-        "bindSpace": "asset-canvas"
+        "bindSpace": "parent-bone-local"
       },
       {
         "id": "calf-l",
@@ -2387,16 +2387,16 @@
       },
       {
         "id": "thigh-r",
-        "parentId": null,
+        "parentId": "spine",
         "startJoint": "hip-r",
         "endJoint": "knee-r",
         "length": 160.31,
         "bind": {
           "position": [
-            435,
-            540
+            -5.0,
+            35.0
           ],
-          "rotation": 86.424,
+          "rotation": 176.424,
           "scale": [
             1,
             1
@@ -2406,7 +2406,7 @@
             0
           ]
         },
-        "bindSpace": "asset-canvas"
+        "bindSpace": "parent-bone-local"
       },
       {
         "id": "calf-r",
