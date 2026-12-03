@@ -417,7 +417,7 @@
     "char.female.terracotta.3q"
   ],
   "version": "0.1.0",
-  "status": "experimental",
+  "status": "reference-only",
   "source": "generated-female-2026-12-03",
   "license": {
     "publicDistribution": "pending",
@@ -489,5 +489,6 @@
       "childAnchor": "shoe.ankle",
       "status": "needs-calibration"
     }
-  ]
+  ],
+  "productionUse": "blocked"
 }

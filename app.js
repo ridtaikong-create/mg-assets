@@ -1,3 +1,4 @@
+import {drawPose} from './pose-preview.js';
 const $ = id => document.getElementById(id);
 const images = new Map();
 const manifests = new Map();
@@ -27,21 +28,23 @@ async function thumbnail(canvas, preview) {
   const width = rect[2] * scale, height = rect[3] * scale;
   cropDraw(canvas.getContext('2d'), image, rect, (canvas.width - width) / 2, (canvas.height - height) / 2, width, height);
 }
+const statusNames = {'experimental':'实验资产','art-review':'待美术审阅','withdrawn':'旧版已停用','reference-only':'拆件参考'};
 const labels = {all:'全部素材',characters:'人物',scenes:'场景',environment:'环境',furniture:'家具',props:'道具',actions:'动作'};
 let expression = 'calm';
+let poseId = 'stand';
 let entries = [], category = 'all', selected = null, rotation = 0, showAnchors = false, playing = false, frame = 0;
 function filteredEntries() {
   const term = $('search').value.trim().toLowerCase();
   return entries.filter(e => (category === 'all' || e.category === category) && [e.name,e.id,...e.tags].join(' ').toLowerCase().includes(term));
 }
 async function renderGallery() {
-  const shown = filteredEntries();
+  const shown = filteredEntries().sort((a,b) => Number(b.status === 'art-review') - Number(a.status === 'art-review'));
   $('gallery').replaceChildren(); $('empty').hidden = shown.length > 0;
   for (const entry of shown) {
     const card = document.createElement('button'); card.className = 'card';
     const canvas = document.createElement('canvas'); canvas.width = 600; canvas.height = 380;
     const name = document.createElement('h3'); name.textContent = entry.name;
-    const meta = document.createElement('p'); meta.textContent = `${labels[entry.category]} · 实验资产 · ${entry.tags.slice(0,2).join(' / ')}`;
+    const meta = document.createElement('p'); meta.textContent = `${labels[entry.category]} · ${statusNames[entry.status] || entry.status} · ${entry.tags.slice(0,2).join(' / ')}`;
     card.append(canvas,name,meta); card.onclick = () => openDetail(entry);
     $('gallery').append(card);
     thumbnail(canvas,entry.preview).catch(error => { meta.textContent = error.message; });
@@ -67,6 +70,7 @@ async function drawDetail() {
   if (!asset) return;
   const canvas = $('assetCanvas'); canvas.width = asset.dimensions[0]; canvas.height = asset.dimensions[1];
   const ctx = canvas.getContext('2d');
+  if (asset.poseAssemblies) { await drawPose(canvas,asset,poseId); return; }
   if (!asset.animation) { await thumbnail(canvas, asset.preview); return; }
   const image = await loadImage(asset.layers[0].path);
   if (selected !== asset) return;
@@ -82,7 +86,7 @@ async function drawDetail() {
 }
 async function openDetail(entry) {
   try {
-    selected = await manifest(entry); expression = 'calm'; showAnchors = false; rotation = 0; playing = false; cancelAnimationFrame(frame);
+    selected = await manifest(entry); poseId = 'stand'; expression = 'calm'; showAnchors = false; rotation = 0; playing = false; cancelAnimationFrame(frame);
     $('assetId').textContent = entry.id; $('assetName').textContent = entry.name;
     $('assetMeta').textContent = `${selected.view} · ${selected.dimensions.join(' × ')} px · ${selected.format}`;
     $('assetInfo').textContent = JSON.stringify({states:selected.states,anchors:selected.anchors,limitations:selected.limitations,license:selected.license},null,2);
@@ -100,6 +104,15 @@ async function openDetail(entry) {
         frame = requestAnimationFrame(tick);
       };
     }
+    if (selected.poseAssemblies) {
+      const label = document.createElement('label'); label.textContent = '实际装配姿态';
+      const select = document.createElement('select');
+      for (const [key,pose] of Object.entries(selected.poseAssemblies)) {
+        const option = document.createElement('option');option.value=key;option.textContent=pose.name;select.append(option);
+      }
+      select.onchange=()=>{poseId=select.value;drawDetail();};label.append(select);$('assetControls').append(label);
+      const link=document.createElement('a');link.href='rig-review.html';link.textContent='查看男女主十二张装配画面 ↗';$('assetControls').append(link);
+    }
     if (selected.expressions) {
       const label = document.createElement('label'); label.textContent = '表情';
       const select = document.createElement('select'); select.id = 'expression';
@@ -109,7 +122,7 @@ async function openDetail(entry) {
       select.onchange = () => { expression = select.value; drawDetail(); };
       label.append(select); $('assetControls').append(label);
     }
-    if (selected.category === 'characters' && !selected.animation) {
+    if (selected.category === 'characters' && !selected.animation && !selected.poseAssemblies) {
       const label = document.createElement('label'); label.textContent = '检查独立图层';
       const select = document.createElement('select');
       for (const [value, text] of [['all','完整部件图集'], ...selected.layers.map(l => [l.id,l.id])]) {

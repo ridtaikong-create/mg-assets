@@ -1,6 +1,6 @@
 # 资产交换协议草案 0.1.0
 
-mg-renderer 接口尚未确认。本文描述本库的数据及图鉴解释方式，rendererCapabilities 全部标记 pending。
+mg-renderer 接口尚未确认。本文描述本库的数据及图鉴解释方式，rendererCapabilities 按资产记录 pending 或 proposed。
 
 ## 坐标与加载
 
@@ -33,3 +33,11 @@ compatibleAssets 表示视觉搭配经过本库示例检查，并非渲染器兼
 - 手部绑定的实例所有权、释放事件及 IK 求解约定。
 - 表情层替换、关键帧插值、动态字体与文字溢出协议。
 - 远近景统一的世界单位、地面透视及家具座高标尺。
+
+## 人物姿态扩展 0.2.0-draft.1
+
+详见 `docs/renderer-handoff/joints-0.2.md`。`poseAssemblies` 每项按 partId 引用 layer，再将 sourceRect 映射到人物画布内的 rect，最后以矩形中心应用 reflection 和 rotation。rect 不改变部件源像素，pose 层的稳定排序为 z。每姿态的 joints 与 boneLengths 是实际装配的二维投影测量。连续上身校准使用同一缩放比，按颈与腰标记对齐。
+
+深屈曲使用独立绘制的连续上身与裤装变体。扩展四肢有绘制的关节延伸，但仍标为 deformation-study-only，不能据此宣称任意骨骼旋转合格。姿态切换目前是离散替换，不提供自动补间。
+
+status 为 withdrawn 或 productionUse 为 blocked 的旧身体资产禁止作为推荐生产素材。它们保留原 ID 及 replacement，以便消费者显式迁移。art-review 表示提供实际画面供审阅。rendererCapabilities 中 proposed 与 pending 都不代表渲染器已实现。

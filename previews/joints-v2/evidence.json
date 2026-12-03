@@ -1,0 +1,138 @@
+{
+  "reviewVersion": "0.2.0-draft.1",
+  "captureMethod": "Chromium headless browser drawing actual source layers on canvas",
+  "rendererInspectedCommit": "35485502eeb3ed4774943bd4afc42a47f9f8cb5a",
+  "rendererIntegration": "not-implemented",
+  "localVisualReview": {
+    "status": "completed-for-the-twelve-shown-poses",
+    "criteria": [
+      "shoulder continuity",
+      "elbow folds",
+      "knee continuity",
+      "lifted foot follows ankle",
+      "seated contact",
+      "phone rear-palm and front-finger occlusion"
+    ],
+    "productionApproval": "pending"
+  },
+  "alphaConnectivity": {
+    "threshold": 48,
+    "minimumComponentArea": 150,
+    "results": [
+      {
+        "gender": "male",
+        "pose": "stand",
+        "largeComponents": [
+          125824
+        ]
+      },
+      {
+        "gender": "male",
+        "pose": "raise",
+        "largeComponents": [
+          123686
+        ]
+      },
+      {
+        "gender": "male",
+        "pose": "elbow",
+        "largeComponents": [
+          123202
+        ]
+      },
+      {
+        "gender": "male",
+        "pose": "knee",
+        "largeComponents": [
+          120008
+        ]
+      },
+      {
+        "gender": "male",
+        "pose": "sit",
+        "largeComponents": [
+          228927
+        ]
+      },
+      {
+        "gender": "male",
+        "pose": "phone",
+        "largeComponents": [
+          124046
+        ]
+      },
+      {
+        "gender": "female",
+        "pose": "stand",
+        "largeComponents": [
+          133715
+        ]
+      },
+      {
+        "gender": "female",
+        "pose": "raise",
+        "largeComponents": [
+          133355
+        ]
+      },
+      {
+        "gender": "female",
+        "pose": "elbow",
+        "largeComponents": [
+          133120
+        ]
+      },
+      {
+        "gender": "female",
+        "pose": "knee",
+        "largeComponents": [
+          128289
+        ]
+      },
+      {
+        "gender": "female",
+        "pose": "sit",
+        "largeComponents": [
+          228323
+        ]
+      },
+      {
+        "gender": "female",
+        "pose": "phone",
+        "largeComponents": [
+          134586
+        ]
+      }
+    ],
+    "interpretation": "Detects detached components only. Does not establish art quality."
+  },
+  "limitations": [
+    "discrete pose replacement",
+    "no arbitrary-angle skinning or mesh deformation",
+    "extended limb pieces remain deformation studies"
+  ],
+  "sourceFileHashes": {
+    "pose-preview.js": "41d406be9701833e515c8b80f91127560084031b0464aba06c0b22a1f343573f",
+    "rig-review.js": "fcceb82a1e8386bcb950f76a2e43eb22303c8f88599f3cb002d1deecbf425d4f",
+    "registry/male-v2.asset.json": "398db3ea6e53b6b13ea8398b67a6998c27ae5356cf1a2d6073d5bb5682ae62cf",
+    "registry/female-v2.asset.json": "fd7719ab9baf4ffd92bceb57bd7b5a4d629ff0f6985ad94f56b75a3cbc8cb31c"
+  },
+  "previews": {
+    "previews/joints-v2/female-contact.png": "4f9733895b6b1e8ba4df505acebe6c658d06ef1d22601bd019d576bbc4fedeec",
+    "previews/joints-v2/female-elbow.png": "da7a408dc2fb60c49ae6a334d1af62033ec9b53b8d66edc5ca4c0f74b735502f",
+    "previews/joints-v2/female-joint-studies.png": "02bf2859ae96c4cef24f0714fb41b6939d7e25c22f72eb2b8c2b22db405493e2",
+    "previews/joints-v2/female-knee.png": "11ee45ab6c94f80ab03dabe496e2692b94344e6e98141852ba004513e0dba30d",
+    "previews/joints-v2/female-phone.png": "95d37cb8dcebd2dda48d436496d307aeeff89c93af73249db1250c0cd8a72a6d",
+    "previews/joints-v2/female-raise.png": "27fdb86f2b02bae9fc429338bdf6424299aadc5d8c262dd32202d4514aad83b3",
+    "previews/joints-v2/female-sit.png": "234384b2f7a23803b90930be024c23f6a40202c97ef82f63676b074c93ca6cd3",
+    "previews/joints-v2/female-stand.png": "1b4fb774b6c2fd94abeb93987b637018ca936f294ae3fede61864b53d1969206",
+    "previews/joints-v2/male-contact.png": "83e6882c1319fad9671b70318b3a04bf2b95a277be7a613b42357602bb6865bf",
+    "previews/joints-v2/male-elbow.png": "ba094b9f47918aa5020a42fb19c798ad472814d39f15e07915a16dc64a9b78a2",
+    "previews/joints-v2/male-joint-studies.png": "7a0ec5832008889734052bd93e60cd61aca97827263df5c9daa208d094961750",
+    "previews/joints-v2/male-knee.png": "8f51f21ebb1d4b8e158ffd9bc684f253bf0da46aa832b2ce9f7c623df420b4f0",
+    "previews/joints-v2/male-phone.png": "9d4b58112fb6bc6d4a843f40955bf0a936016a26bd1b916e074ef9513fc210aa",
+    "previews/joints-v2/male-raise.png": "50e0d7507164eece97d88725216bd250f05484656d5f607ec6a65e34527205b1",
+    "previews/joints-v2/male-sit.png": "f2e7ba312dc03c1d026afbe9b1301f0361824dee1d9a5b50c7e5daaa8755d97d",
+    "previews/joints-v2/male-stand.png": "effc1cd844b9ef6c84863ae3b9fc0b52e254d93945a79d101c341027740f7f51"
+  }
+}

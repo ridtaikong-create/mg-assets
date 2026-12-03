@@ -293,7 +293,7 @@
     "prop.phone.blank"
   ],
   "version": "0.1.0",
-  "status": "experimental",
+  "status": "withdrawn",
   "source": "generated-2026-12",
   "license": {
     "publicDistribution": "pending",
@@ -332,5 +332,8 @@
         ]
       }
     ]
-  }
+  },
+  "productionUse": "blocked",
+  "replacement": "char.male.joint-redesign.v2",
+  "withdrawalReason": "实际渲染发现肩、肘、膝拼接断层，旧身体部件停止作为推荐素材。"
 }

@@ -405,7 +405,7 @@
     "char.male.olive.3q"
   ],
   "version": "0.1.0",
-  "status": "experimental",
+  "status": "reference-only",
   "source": "generated-2026-12",
   "license": {
     "publicDistribution": "pending",
@@ -506,5 +506,6 @@
       ]
     }
   ],
-  "anchorCalibration": "Anchors are visual estimates in sourceRect-local pixels. Validate overlap and natural bone lengths before production."
+  "anchorCalibration": "Anchors are visual estimates in sourceRect-local pixels. Validate overlap and natural bone lengths before production.",
+  "productionUse": "blocked"
 }

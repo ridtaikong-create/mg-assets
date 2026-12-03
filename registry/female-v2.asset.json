@@ -1,0 +1,2472 @@
+{
+  "id": "char.female.joint-redesign.v2",
+  "name": "女主 · 关节重绘与专用姿态",
+  "category": "characters",
+  "format": "png-atlas",
+  "tags": [
+    "女主",
+    "关节重绘",
+    "抬手",
+    "屈肘",
+    "屈膝",
+    "坐姿",
+    "手机"
+  ],
+  "view": "three-quarter",
+  "dimensions": [
+    800,
+    1000
+  ],
+  "layers": [
+    {
+      "id": "torso",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        35,
+        21,
+        253,
+        289
+      ],
+      "z": 0,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap"
+    },
+    {
+      "id": "sleeve-relaxed",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        413,
+        10,
+        118,
+        302
+      ],
+      "z": 1,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap"
+    },
+    {
+      "id": "sleeve-raised",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        639,
+        19,
+        272,
+        277
+      ],
+      "z": 2,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap"
+    },
+    {
+      "id": "sleeve-bent",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        976,
+        52,
+        228,
+        234
+      ],
+      "z": 3,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap"
+    },
+    {
+      "id": "hand-relaxed",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        103,
+        322,
+        116,
+        287
+      ],
+      "z": 4,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "hand-open",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        376,
+        320,
+        157,
+        299
+      ],
+      "z": 5,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "hand-grip",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        710,
+        380,
+        167,
+        229
+      ],
+      "z": 6,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "grip-occlusion",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        985,
+        367,
+        226,
+        189
+      ],
+      "z": 7,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "pants-stand",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        96,
+        630,
+        125,
+        305
+      ],
+      "z": 8,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "pants-sit",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        337,
+        647,
+        252,
+        272
+      ],
+      "z": 9,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "pants-knee",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        695,
+        630,
+        185,
+        302
+      ],
+      "z": 10,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "shoe-pair",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        949,
+        752,
+        286,
+        128
+      ],
+      "z": 11,
+      "construction": "purpose-painted-module",
+      "jointExtension": "pose-specific"
+    },
+    {
+      "id": "upper-arm-extended",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        76,
+        949,
+        175,
+        297
+      ],
+      "z": 12,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap",
+      "jointZones": [
+        {
+          "id": "proximal",
+          "center": [
+            87.5,
+            42
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        },
+        {
+          "id": "distal",
+          "center": [
+            87.5,
+            255
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        }
+      ],
+      "usableMotion": "deformation-study-only"
+    },
+    {
+      "id": "forearm-extended",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        411,
+        953,
+        134,
+        286
+      ],
+      "z": 13,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap",
+      "jointZones": [
+        {
+          "id": "proximal",
+          "center": [
+            67.0,
+            42
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        },
+        {
+          "id": "distal",
+          "center": [
+            67.0,
+            244
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        }
+      ],
+      "usableMotion": "deformation-study-only"
+    },
+    {
+      "id": "thigh-extended",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        698,
+        948,
+        167,
+        298
+      ],
+      "z": 14,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap",
+      "jointZones": [
+        {
+          "id": "proximal",
+          "center": [
+            83.5,
+            42
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        },
+        {
+          "id": "distal",
+          "center": [
+            83.5,
+            256
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        }
+      ],
+      "usableMotion": "deformation-study-only"
+    },
+    {
+      "id": "calf-extended",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        1037,
+        951,
+        123,
+        291
+      ],
+      "z": 15,
+      "construction": "purpose-painted-module",
+      "jointExtension": "painted-overlap",
+      "jointZones": [
+        {
+          "id": "proximal",
+          "center": [
+            61.5,
+            42
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        },
+        {
+          "id": "distal",
+          "center": [
+            61.5,
+            249
+          ],
+          "radius": 40,
+          "paintedExtensionPixels": 42,
+          "status": "paint-extension-study"
+        }
+      ],
+      "usableMotion": "deformation-study-only"
+    },
+    {
+      "id": "head",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        640,
+        839,
+        282,
+        394
+      ],
+      "z": 20,
+      "construction": "preserved-original-head"
+    },
+    {
+      "id": "phone",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        1272,
+        638,
+        144,
+        258
+      ],
+      "z": 30
+    },
+    {
+      "id": "grip-thumb",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        1110,
+        367,
+        101,
+        132
+      ],
+      "z": 31,
+      "construction": "independently-painted-thumb-overlay"
+    },
+    {
+      "id": "shoe-single",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        331,
+        935,
+        258,
+        234
+      ],
+      "z": 9,
+      "construction": "preserved-independent-shoe-art"
+    },
+    {
+      "id": "seat-bench",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        775,
+        642,
+        370,
+        276
+      ],
+      "z": 0
+    },
+    {
+      "id": "grip-fingers",
+      "path": "assets/characters/v2/female-body.png",
+      "sourceRect": [
+        985,
+        371,
+        89,
+        185
+      ],
+      "z": 32
+    },
+    {
+      "id": "upper-relaxed",
+      "path": "assets/characters/v2/female-upper-poses.png",
+      "sourceRect": [
+        84,
+        71,
+        543,
+        514
+      ],
+      "z": 18,
+      "construction": "purpose-painted-continuous-pose-module",
+      "localLandmarks": {
+        "neck": [
+          222,
+          39
+        ],
+        "waist": [
+          222,
+          446
+        ],
+        "wl": [
+          31,
+          494
+        ],
+        "wr": [
+          416,
+          494
+        ],
+        "sl": [
+          61,
+          89
+        ],
+        "sr": [
+          382,
+          89
+        ],
+        "el": [
+          26,
+          315.23478260869564
+        ],
+        "er": [
+          416,
+          315.23478260869564
+        ]
+      },
+      "pivot": [
+        222,
+        39
+      ]
+    },
+    {
+      "id": "upper-raised",
+      "path": "assets/characters/v2/female-upper-poses.png",
+      "sourceRect": [
+        627,
+        61,
+        604,
+        524
+      ],
+      "z": 18,
+      "construction": "purpose-painted-continuous-pose-module",
+      "localLandmarks": {
+        "neck": [
+          223,
+          48
+        ],
+        "waist": [
+          223,
+          456
+        ],
+        "wl": [
+          33,
+          504
+        ],
+        "wr": [
+          573,
+          27
+        ],
+        "sl": [
+          63,
+          99
+        ],
+        "sr": [
+          393,
+          109
+        ],
+        "el": [
+          23,
+          325.2869565217391
+        ],
+        "er": [
+          503,
+          199
+        ]
+      },
+      "pivot": [
+        223,
+        48
+      ]
+    },
+    {
+      "id": "upper-bent",
+      "path": "assets/characters/v2/female-upper-poses.png",
+      "sourceRect": [
+        57,
+        680,
+        590,
+        533
+      ],
+      "z": 18,
+      "construction": "purpose-painted-continuous-pose-module",
+      "localLandmarks": {
+        "neck": [
+          243,
+          40
+        ],
+        "waist": [
+          243,
+          456
+        ],
+        "wl": [
+          48,
+          510
+        ],
+        "wr": [
+          568,
+          274
+        ],
+        "sl": [
+          83,
+          100
+        ],
+        "sr": [
+          401,
+          100
+        ],
+        "el": [
+          48,
+          331.704347826087
+        ],
+        "er": [
+          421,
+          305
+        ]
+      },
+      "pivot": [
+        243,
+        40
+      ]
+    },
+    {
+      "id": "shoulder-overlap",
+      "path": "assets/characters/v2/female-upper-poses.png",
+      "sourceRect": [
+        789,
+        783,
+        317,
+        313
+      ],
+      "z": 18,
+      "construction": "purpose-painted-continuous-pose-module"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "neck",
+      "position": [
+        400.0,
+        285.0
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "shoulder-l",
+      "position": [
+        309.02,
+        313.26
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "shoulder-r",
+      "position": [
+        490.42,
+        313.26
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "elbow-l",
+      "position": [
+        289.24,
+        441.1
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "elbow-r",
+      "position": [
+        509.63,
+        441.1
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "wrist-l",
+      "position": [
+        292.06,
+        542.13
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "wrist-r",
+      "position": [
+        509.63,
+        542.13
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "pelvis",
+      "position": [
+        400,
+        535
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "hip-l",
+      "position": [
+        365,
+        540
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "hip-r",
+      "position": [
+        435,
+        540
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "knee-l",
+      "position": [
+        360,
+        700
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "knee-r",
+      "position": [
+        445,
+        700
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "ankle-l",
+      "position": [
+        360,
+        850
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "ankle-r",
+      "position": [
+        445,
+        850
+      ],
+      "space": "asset-canvas",
+      "precision": "landmark-calibrated"
+    },
+    {
+      "id": "phone-grip",
+      "position": [
+        579.69,
+        414.38
+      ],
+      "pose": "phone",
+      "space": "asset-canvas"
+    },
+    {
+      "id": "upper-arm-extended.proximal",
+      "layer": "upper-arm-extended",
+      "position": [
+        87.5,
+        42
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "upper-arm-extended.distal",
+      "layer": "upper-arm-extended",
+      "position": [
+        87.5,
+        255
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "forearm-extended.proximal",
+      "layer": "forearm-extended",
+      "position": [
+        67.0,
+        42
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "forearm-extended.distal",
+      "layer": "forearm-extended",
+      "position": [
+        67.0,
+        244
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "thigh-extended.proximal",
+      "layer": "thigh-extended",
+      "position": [
+        83.5,
+        42
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "thigh-extended.distal",
+      "layer": "thigh-extended",
+      "position": [
+        83.5,
+        256
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "calf-extended.proximal",
+      "layer": "calf-extended",
+      "position": [
+        61.5,
+        42
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "calf-extended.distal",
+      "layer": "calf-extended",
+      "position": [
+        61.5,
+        249
+      ],
+      "space": "sourceRect-local",
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "upper-relaxed.neck",
+      "layer": "upper-relaxed",
+      "position": [
+        222,
+        39
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-relaxed.waist",
+      "layer": "upper-relaxed",
+      "position": [
+        222,
+        446
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-relaxed.wl",
+      "layer": "upper-relaxed",
+      "position": [
+        31,
+        494
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-relaxed.wr",
+      "layer": "upper-relaxed",
+      "position": [
+        416,
+        494
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-relaxed.sl",
+      "layer": "upper-relaxed",
+      "position": [
+        61,
+        89
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-relaxed.sr",
+      "layer": "upper-relaxed",
+      "position": [
+        382,
+        89
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-relaxed.el",
+      "layer": "upper-relaxed",
+      "position": [
+        26,
+        315.23478260869564
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-relaxed.er",
+      "layer": "upper-relaxed",
+      "position": [
+        416,
+        315.23478260869564
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.neck",
+      "layer": "upper-raised",
+      "position": [
+        223,
+        48
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.waist",
+      "layer": "upper-raised",
+      "position": [
+        223,
+        456
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.wl",
+      "layer": "upper-raised",
+      "position": [
+        33,
+        504
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.wr",
+      "layer": "upper-raised",
+      "position": [
+        573,
+        27
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.sl",
+      "layer": "upper-raised",
+      "position": [
+        63,
+        99
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.sr",
+      "layer": "upper-raised",
+      "position": [
+        393,
+        109
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.el",
+      "layer": "upper-raised",
+      "position": [
+        23,
+        325.2869565217391
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-raised.er",
+      "layer": "upper-raised",
+      "position": [
+        503,
+        199
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.neck",
+      "layer": "upper-bent",
+      "position": [
+        243,
+        40
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.waist",
+      "layer": "upper-bent",
+      "position": [
+        243,
+        456
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.wl",
+      "layer": "upper-bent",
+      "position": [
+        48,
+        510
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.wr",
+      "layer": "upper-bent",
+      "position": [
+        568,
+        274
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.sl",
+      "layer": "upper-bent",
+      "position": [
+        83,
+        100
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.sr",
+      "layer": "upper-bent",
+      "position": [
+        401,
+        100
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.el",
+      "layer": "upper-bent",
+      "position": [
+        48,
+        331.704347826087
+      ],
+      "space": "sourceRect-local"
+    },
+    {
+      "id": "upper-bent.er",
+      "layer": "upper-bent",
+      "position": [
+        421,
+        305
+      ],
+      "space": "sourceRect-local"
+    }
+  ],
+  "states": [
+    "stand",
+    "raise",
+    "elbow",
+    "knee",
+    "sit",
+    "phone"
+  ],
+  "compatibleAssets": [
+    "prop.phone.blank",
+    "scene.park.autumn"
+  ],
+  "source": "generated-joints-2026-12-03",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "files": [
+    {
+      "path": "assets/characters/female-atlas.png",
+      "sha256": "3208076c75d9880c4e2e8c7cc66564ded7413d354d99b93ebb11bf24c41ebef4"
+    },
+    {
+      "path": "assets/characters/male-atlas.png",
+      "sha256": "5de7695dceebb9f2c435ac62fca7275da3da2474fe2162e4e87fc485cc28d160"
+    },
+    {
+      "path": "assets/characters/v2/female-body.png",
+      "sha256": "14b3705d4182ae6f6ae3e52db9eb158e9488b823d77d9bc2d5f65878a3a2d8d2"
+    },
+    {
+      "path": "assets/characters/v2/female-upper-poses.png",
+      "sha256": "6f7432c9ee216e3c09476d4716f0410aa7fe3b72213027f05a22d0f0e47241df"
+    },
+    {
+      "path": "previews/joints-v2/female-stand.png",
+      "sha256": "1b4fb774b6c2fd94abeb93987b637018ca936f294ae3fede61864b53d1969206"
+    }
+  ],
+  "preview": {
+    "path": "previews/joints-v2/female-stand.png"
+  },
+  "version": "0.2.0-draft.1",
+  "status": "art-review",
+  "poseAssemblies": {
+    "stand": {
+      "name": "完整站姿",
+      "layers": [
+        {
+          "id": "pants",
+          "partId": "pants-stand",
+          "rect": [
+            318,
+            505,
+            165,
+            350
+          ],
+          "z": 10
+        },
+        {
+          "id": "head",
+          "partId": "head",
+          "rect": [
+            330,
+            120,
+            150,
+            190
+          ],
+          "z": 20
+        },
+        {
+          "id": "shoe-0",
+          "partId": "shoe-single",
+          "rect": [
+            295.2,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": false
+        },
+        {
+          "id": "shoe-1",
+          "partId": "shoe-single",
+          "rect": [
+            419.8,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": true
+        },
+        {
+          "id": "upper-body",
+          "partId": "upper-relaxed",
+          "rect": [
+            274.55,
+            262.96,
+            306.86,
+            290.47
+          ],
+          "z": 18
+        },
+        {
+          "id": "left-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            262.66,
+            530.13,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": true
+        },
+        {
+          "id": "right-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            497.03,
+            530.13,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": false
+        }
+      ],
+      "contact": {
+        "groundY": 932,
+        "seat": null
+      },
+      "reviewStatus": "needs-visual-review",
+      "interpolation": "discrete-module-swap",
+      "joints": {
+        "neck": [
+          400.0,
+          285.0
+        ],
+        "shoulder-l": [
+          309.02,
+          313.26
+        ],
+        "shoulder-r": [
+          490.42,
+          313.26
+        ],
+        "elbow-l": [
+          289.24,
+          441.1
+        ],
+        "elbow-r": [
+          509.63,
+          441.1
+        ],
+        "wrist-l": [
+          292.06,
+          542.13
+        ],
+        "wrist-r": [
+          509.63,
+          542.13
+        ],
+        "pelvis": [
+          400,
+          535
+        ],
+        "hip-l": [
+          365,
+          540
+        ],
+        "hip-r": [
+          435,
+          540
+        ],
+        "knee-l": [
+          360,
+          700
+        ],
+        "knee-r": [
+          445,
+          700
+        ],
+        "ankle-l": [
+          360,
+          850
+        ],
+        "ankle-r": [
+          445,
+          850
+        ]
+      },
+      "calibration": {
+        "sourceNeck": [
+          306,
+          110
+        ],
+        "sourceWaist": [
+          306,
+          517
+        ],
+        "sourceScale": 0.5651105651105651,
+        "method": "landmark-aligned-uniform-scale",
+        "sourceFile": "assets/characters/v2/female-upper-poses.png"
+      },
+      "boneLengths": {
+        "upper-arm-l": 129.36,
+        "upper-arm-r": 129.28,
+        "forearm-l": 101.07,
+        "forearm-r": 101.03,
+        "thigh-l": 160.08,
+        "thigh-r": 160.31,
+        "calf-l": 150.0,
+        "calf-r": 150.0
+      },
+      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths."
+    },
+    "raise": {
+      "name": "抬手",
+      "layers": [
+        {
+          "id": "pants",
+          "partId": "pants-stand",
+          "rect": [
+            318,
+            505,
+            165,
+            350
+          ],
+          "z": 10
+        },
+        {
+          "id": "head",
+          "partId": "head",
+          "rect": [
+            330,
+            120,
+            150,
+            190
+          ],
+          "z": 20
+        },
+        {
+          "id": "shoe-0",
+          "partId": "shoe-single",
+          "rect": [
+            295.2,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": false
+        },
+        {
+          "id": "shoe-1",
+          "partId": "shoe-single",
+          "rect": [
+            419.8,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": true
+        },
+        {
+          "id": "upper-body",
+          "partId": "upper-raised",
+          "rect": [
+            274.29,
+            257.94,
+            340.49,
+            295.39
+          ],
+          "z": 18
+        },
+        {
+          "id": "left-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            263.49,
+            530.06,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": true
+        },
+        {
+          "id": "right-hand",
+          "partId": "hand-open",
+          "rect": [
+            569.3,
+            188.16000000000003,
+            56,
+            100
+          ],
+          "z": 19,
+          "flipX": false,
+          "flipY": true
+        }
+      ],
+      "contact": {
+        "groundY": 932,
+        "seat": null
+      },
+      "reviewStatus": "needs-visual-review",
+      "interpolation": "discrete-module-swap",
+      "joints": {
+        "neck": [
+          400.0,
+          285.0
+        ],
+        "shoulder-l": [
+          309.8,
+          313.75
+        ],
+        "shoulder-r": [
+          495.83,
+          319.39
+        ],
+        "elbow-l": [
+          287.25,
+          441.31
+        ],
+        "elbow-r": [
+          557.84,
+          370.12
+        ],
+        "wrist-l": [
+          292.89,
+          542.06
+        ],
+        "wrist-r": [
+          597.3,
+          273.16
+        ],
+        "pelvis": [
+          400,
+          535
+        ],
+        "hip-l": [
+          365,
+          540
+        ],
+        "hip-r": [
+          435,
+          540
+        ],
+        "knee-l": [
+          360,
+          700
+        ],
+        "knee-r": [
+          445,
+          700
+        ],
+        "ankle-l": [
+          360,
+          850
+        ],
+        "ankle-r": [
+          445,
+          850
+        ]
+      },
+      "calibration": {
+        "sourceNeck": [
+          850,
+          109
+        ],
+        "sourceWaist": [
+          850,
+          517
+        ],
+        "sourceScale": 0.5637254901960784,
+        "method": "landmark-aligned-uniform-scale",
+        "sourceFile": "assets/characters/v2/female-upper-poses.png"
+      },
+      "boneLengths": {
+        "upper-arm-l": 129.54,
+        "upper-arm-r": 80.12,
+        "forearm-l": 100.91,
+        "forearm-r": 104.68,
+        "thigh-l": 160.08,
+        "thigh-r": 160.31,
+        "calf-l": 150.0,
+        "calf-r": 150.0
+      },
+      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths."
+    },
+    "elbow": {
+      "name": "屈肘",
+      "layers": [
+        {
+          "id": "pants",
+          "partId": "pants-stand",
+          "rect": [
+            318,
+            505,
+            165,
+            350
+          ],
+          "z": 10
+        },
+        {
+          "id": "head",
+          "partId": "head",
+          "rect": [
+            330,
+            120,
+            150,
+            190
+          ],
+          "z": 20
+        },
+        {
+          "id": "shoe-0",
+          "partId": "shoe-single",
+          "rect": [
+            295.2,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": false
+        },
+        {
+          "id": "shoe-1",
+          "partId": "shoe-single",
+          "rect": [
+            419.8,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": true
+        },
+        {
+          "id": "upper-body",
+          "partId": "upper-bent",
+          "rect": [
+            265.65,
+            262.88,
+            326.2,
+            294.69
+          ],
+          "z": 18
+        },
+        {
+          "id": "left-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            262.79,
+            532.86,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": true
+        },
+        {
+          "id": "right-hand",
+          "partId": "hand-open",
+          "rect": [
+            594.69,
+            364.38,
+            60,
+            100
+          ],
+          "z": 19,
+          "flipX": false,
+          "rotation": -90
+        }
+      ],
+      "contact": {
+        "groundY": 932,
+        "seat": null
+      },
+      "reviewStatus": "needs-visual-review",
+      "interpolation": "discrete-module-swap",
+      "joints": {
+        "neck": [
+          400.0,
+          285.0
+        ],
+        "shoulder-l": [
+          311.54,
+          318.17
+        ],
+        "shoulder-r": [
+          487.36,
+          318.17
+        ],
+        "elbow-l": [
+          292.19,
+          446.28
+        ],
+        "elbow-r": [
+          498.41,
+          431.51
+        ],
+        "wrist-l": [
+          292.19,
+          544.86
+        ],
+        "wrist-r": [
+          579.69,
+          414.38
+        ],
+        "pelvis": [
+          400,
+          535
+        ],
+        "hip-l": [
+          365,
+          540
+        ],
+        "hip-r": [
+          435,
+          540
+        ],
+        "knee-l": [
+          360,
+          700
+        ],
+        "knee-r": [
+          445,
+          700
+        ],
+        "ankle-l": [
+          360,
+          850
+        ],
+        "ankle-r": [
+          445,
+          850
+        ]
+      },
+      "calibration": {
+        "sourceNeck": [
+          300,
+          720
+        ],
+        "sourceWaist": [
+          300,
+          1136
+        ],
+        "sourceScale": 0.5528846153846154,
+        "method": "landmark-aligned-uniform-scale",
+        "sourceFile": "assets/characters/v2/female-upper-poses.png"
+      },
+      "boneLengths": {
+        "upper-arm-l": 129.56,
+        "upper-arm-r": 113.88,
+        "forearm-l": 98.58,
+        "forearm-r": 83.07,
+        "thigh-l": 160.08,
+        "thigh-r": 160.31,
+        "calf-l": 150.0,
+        "calf-r": 150.0
+      },
+      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths."
+    },
+    "knee": {
+      "name": "屈膝",
+      "layers": [
+        {
+          "id": "head",
+          "partId": "head",
+          "rect": [
+            330,
+            120,
+            150,
+            190
+          ],
+          "z": 20
+        },
+        {
+          "id": "pants",
+          "partId": "pants-knee",
+          "rect": [
+            318,
+            505,
+            235,
+            350
+          ],
+          "z": 10
+        },
+        {
+          "id": "shoe-0",
+          "partId": "shoe-single",
+          "rect": [
+            295.2,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": false
+        },
+        {
+          "id": "shoe-1",
+          "partId": "shoe-single",
+          "rect": [
+            474.8,
+            698.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": true
+        },
+        {
+          "id": "upper-body",
+          "partId": "upper-relaxed",
+          "rect": [
+            274.55,
+            262.96,
+            306.86,
+            290.47
+          ],
+          "z": 18
+        },
+        {
+          "id": "left-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            262.66,
+            530.13,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": true
+        },
+        {
+          "id": "right-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            497.03,
+            530.13,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": false
+        }
+      ],
+      "contact": {
+        "groundY": 932,
+        "seat": null
+      },
+      "reviewStatus": "needs-visual-review",
+      "interpolation": "discrete-module-swap",
+      "joints": {
+        "neck": [
+          400.0,
+          285.0
+        ],
+        "shoulder-l": [
+          309.02,
+          313.26
+        ],
+        "shoulder-r": [
+          490.42,
+          313.26
+        ],
+        "elbow-l": [
+          289.24,
+          441.1
+        ],
+        "elbow-r": [
+          509.63,
+          441.1
+        ],
+        "wrist-l": [
+          292.06,
+          542.13
+        ],
+        "wrist-r": [
+          509.63,
+          542.13
+        ],
+        "pelvis": [
+          400,
+          535
+        ],
+        "hip-l": [
+          365,
+          540
+        ],
+        "hip-r": [
+          435,
+          540
+        ],
+        "knee-l": [
+          360,
+          700
+        ],
+        "knee-r": [
+          515,
+          565
+        ],
+        "ankle-l": [
+          360,
+          850
+        ],
+        "ankle-r": [
+          500,
+          718
+        ]
+      },
+      "calibration": {
+        "sourceNeck": [
+          306,
+          110
+        ],
+        "sourceWaist": [
+          306,
+          517
+        ],
+        "sourceScale": 0.5651105651105651,
+        "method": "landmark-aligned-uniform-scale",
+        "sourceFile": "assets/characters/v2/female-upper-poses.png"
+      },
+      "boneLengths": {
+        "upper-arm-l": 129.36,
+        "upper-arm-r": 129.28,
+        "forearm-l": 101.07,
+        "forearm-r": 101.03,
+        "thigh-l": 160.08,
+        "thigh-r": 83.82,
+        "calf-l": 150.0,
+        "calf-r": 153.73
+      },
+      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths."
+    },
+    "sit": {
+      "name": "坐姿",
+      "layers": [
+        {
+          "id": "head",
+          "partId": "head",
+          "rect": [
+            330,
+            120,
+            150,
+            190
+          ],
+          "z": 20
+        },
+        {
+          "id": "pants",
+          "partId": "pants-sit",
+          "rect": [
+            318,
+            500,
+            310,
+            320
+          ],
+          "z": 10
+        },
+        {
+          "id": "seat-support",
+          "partId": "seat-bench",
+          "rect": [
+            70,
+            415,
+            620,
+            460
+          ],
+          "z": 0
+        },
+        {
+          "id": "shoe-0",
+          "partId": "shoe-single",
+          "rect": [
+            475.2,
+            785.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": false
+        },
+        {
+          "id": "shoe-1",
+          "partId": "shoe-single",
+          "rect": [
+            574.8,
+            785.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": true
+        },
+        {
+          "id": "upper-body",
+          "partId": "upper-relaxed",
+          "rect": [
+            274.55,
+            262.96,
+            306.86,
+            290.47
+          ],
+          "z": 18
+        },
+        {
+          "id": "left-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            262.66,
+            530.13,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": true
+        },
+        {
+          "id": "right-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            497.03,
+            530.13,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": false
+        }
+      ],
+      "contact": {
+        "groundY": 890,
+        "seat": [
+          400,
+          650
+        ]
+      },
+      "reviewStatus": "needs-visual-review",
+      "interpolation": "discrete-module-swap",
+      "joints": {
+        "neck": [
+          400.0,
+          285.0
+        ],
+        "shoulder-l": [
+          309.02,
+          313.26
+        ],
+        "shoulder-r": [
+          490.42,
+          313.26
+        ],
+        "elbow-l": [
+          289.24,
+          441.1
+        ],
+        "elbow-r": [
+          509.63,
+          441.1
+        ],
+        "wrist-l": [
+          292.06,
+          542.13
+        ],
+        "wrist-r": [
+          509.63,
+          542.13
+        ],
+        "pelvis": [
+          400,
+          535
+        ],
+        "hip-l": [
+          375,
+          565
+        ],
+        "hip-r": [
+          405,
+          565
+        ],
+        "knee-l": [
+          550,
+          650
+        ],
+        "knee-r": [
+          600,
+          650
+        ],
+        "ankle-l": [
+          540,
+          805
+        ],
+        "ankle-r": [
+          600,
+          805
+        ]
+      },
+      "calibration": {
+        "sourceNeck": [
+          306,
+          110
+        ],
+        "sourceWaist": [
+          306,
+          517
+        ],
+        "sourceScale": 0.5651105651105651,
+        "method": "landmark-aligned-uniform-scale",
+        "sourceFile": "assets/characters/v2/female-upper-poses.png"
+      },
+      "boneLengths": {
+        "upper-arm-l": 129.36,
+        "upper-arm-r": 129.28,
+        "forearm-l": 101.07,
+        "forearm-r": 101.03,
+        "thigh-l": 194.55,
+        "thigh-r": 212.72,
+        "calf-l": 155.32,
+        "calf-r": 155.0
+      },
+      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths."
+    },
+    "phone": {
+      "name": "握持手机",
+      "layers": [
+        {
+          "id": "pants",
+          "partId": "pants-stand",
+          "rect": [
+            318,
+            505,
+            165,
+            350
+          ],
+          "z": 10
+        },
+        {
+          "id": "head",
+          "partId": "head",
+          "rect": [
+            330,
+            120,
+            150,
+            190
+          ],
+          "z": 20
+        },
+        {
+          "id": "shoe-0",
+          "partId": "shoe-single",
+          "rect": [
+            295.2,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": false
+        },
+        {
+          "id": "shoe-1",
+          "partId": "shoe-single",
+          "rect": [
+            419.8,
+            830.0,
+            90,
+            100
+          ],
+          "z": 9,
+          "flipX": true
+        },
+        {
+          "id": "upper-body",
+          "partId": "upper-bent",
+          "rect": [
+            265.65,
+            262.88,
+            326.2,
+            294.69
+          ],
+          "z": 18
+        },
+        {
+          "id": "left-hand",
+          "partId": "hand-relaxed",
+          "rect": [
+            262.79,
+            532.86,
+            42,
+            98
+          ],
+          "z": 19,
+          "flipX": true
+        },
+        {
+          "id": "phone-1",
+          "partId": "phone",
+          "rect": [
+            572.73,
+            331.38,
+            32,
+            64
+          ],
+          "z": 22,
+          "instanceId": "phone-1",
+          "owner": "right-hand"
+        },
+        {
+          "id": "thumb",
+          "partId": "grip-thumb",
+          "rect": [
+            593.73,
+            354.38,
+            14,
+            24
+          ],
+          "z": 23
+        },
+        {
+          "id": "fingers",
+          "partId": "grip-fingers",
+          "rect": [
+            567.73,
+            336.38,
+            13,
+            43
+          ],
+          "z": 24
+        },
+        {
+          "id": "right-hand",
+          "partId": "hand-grip",
+          "rect": [
+            530.73,
+            321.38,
+            72,
+            100
+          ],
+          "z": 19,
+          "flipX": false
+        }
+      ],
+      "contact": {
+        "groundY": 932,
+        "seat": null
+      },
+      "reviewStatus": "needs-visual-review",
+      "interpolation": "discrete-module-swap",
+      "joints": {
+        "neck": [
+          400.0,
+          285.0
+        ],
+        "shoulder-l": [
+          311.54,
+          318.17
+        ],
+        "shoulder-r": [
+          487.36,
+          318.17
+        ],
+        "elbow-l": [
+          292.19,
+          446.28
+        ],
+        "elbow-r": [
+          498.41,
+          431.51
+        ],
+        "wrist-l": [
+          292.19,
+          544.86
+        ],
+        "wrist-r": [
+          579.69,
+          414.38
+        ],
+        "pelvis": [
+          400,
+          535
+        ],
+        "hip-l": [
+          365,
+          540
+        ],
+        "hip-r": [
+          435,
+          540
+        ],
+        "knee-l": [
+          360,
+          700
+        ],
+        "knee-r": [
+          445,
+          700
+        ],
+        "ankle-l": [
+          360,
+          850
+        ],
+        "ankle-r": [
+          445,
+          850
+        ]
+      },
+      "calibration": {
+        "sourceNeck": [
+          300,
+          720
+        ],
+        "sourceWaist": [
+          300,
+          1136
+        ],
+        "sourceScale": 0.5528846153846154,
+        "method": "landmark-aligned-uniform-scale",
+        "sourceFile": "assets/characters/v2/female-upper-poses.png"
+      },
+      "boneLengths": {
+        "upper-arm-l": 129.56,
+        "upper-arm-r": 113.88,
+        "forearm-l": 98.58,
+        "forearm-r": 83.07,
+        "thigh-l": 160.08,
+        "thigh-r": 160.31,
+        "calf-l": 150.0,
+        "calf-r": 150.0
+      },
+      "boneLengthMeaning": "Projected design-pixel distances measured on this pose, not 3D anatomical bone lengths."
+    }
+  },
+  "geometry": {
+    "unit": "design-pixel",
+    "origin": "top-left",
+    "positiveRotation": "clockwise",
+    "sourceRectOrigin": "top-left",
+    "rectTransform": "source rectangle maps to destination rectangle, then reflects about its center"
+  },
+  "construction": {
+    "body": "individually-painted-parts",
+    "head": "preserved-original",
+    "deepBends": "continuous-pose-specific-sleeves-and-pants",
+    "upperBody": "purpose-painted-continuous-shoulder-and-elbow-pose-modules"
+  },
+  "rendererCapabilities": {
+    "poseModules": "proposed",
+    "jointMask": "pending",
+    "mesh2d": "pending"
+  },
+  "limitations": [
+    "姿态离散替换，未实现任意关节角度插值",
+    "网格变形与渲染器适配待实现",
+    "须依据十二张实际装配画面进行美术验收"
+  ],
+  "rendererHandoff": "docs/renderer-handoff/joints-0.2.md",
+  "rig": {
+    "id": "female-pose-modules",
+    "version": "0.2.0-draft.1",
+    "coordinates": "design-pixel",
+    "bindPose": "stand",
+    "jointCenters": {
+      "neck": [
+        400.0,
+        285.0
+      ],
+      "shoulder-l": [
+        309.02,
+        313.26
+      ],
+      "shoulder-r": [
+        490.42,
+        313.26
+      ],
+      "elbow-l": [
+        289.24,
+        441.1
+      ],
+      "elbow-r": [
+        509.63,
+        441.1
+      ],
+      "wrist-l": [
+        292.06,
+        542.13
+      ],
+      "wrist-r": [
+        509.63,
+        542.13
+      ],
+      "pelvis": [
+        400,
+        535
+      ],
+      "hip-l": [
+        365,
+        540
+      ],
+      "hip-r": [
+        435,
+        540
+      ],
+      "knee-l": [
+        360,
+        700
+      ],
+      "knee-r": [
+        445,
+        700
+      ],
+      "ankle-l": [
+        360,
+        850
+      ],
+      "ankle-r": [
+        445,
+        850
+      ]
+    },
+    "boneLengths": {
+      "upper-arm-l": 129.36,
+      "upper-arm-r": 129.28,
+      "forearm-l": 101.07,
+      "forearm-r": 101.03,
+      "thigh-l": 160.08,
+      "thigh-r": 160.31,
+      "calf-l": 150.0,
+      "calf-r": 150.0
+    },
+    "deformation": "not-implemented",
+    "jointMotionPolicy": "Use explicit pose replacements. Extended pieces remain deformation studies until reviewed in motion.",
+    "bones": [
+      {
+        "id": "spine",
+        "parentId": null,
+        "startJoint": "pelvis",
+        "endJoint": "neck",
+        "length": 250.0,
+        "bind": {
+          "position": [
+            400,
+            535
+          ],
+          "rotation": -90.0,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "asset-canvas"
+      },
+      {
+        "id": "upper-arm-l",
+        "parentId": null,
+        "startJoint": "shoulder-l",
+        "endJoint": "elbow-l",
+        "length": 129.36,
+        "bind": {
+          "position": [
+            309.02,
+            313.26
+          ],
+          "rotation": 98.795,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "asset-canvas"
+      },
+      {
+        "id": "forearm-l",
+        "parentId": "upper-arm-l",
+        "startJoint": "elbow-l",
+        "endJoint": "wrist-l",
+        "length": 101.07,
+        "bind": {
+          "position": [
+            129.36,
+            0
+          ],
+          "rotation": -10.394,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "parent-bone-local"
+      },
+      {
+        "id": "upper-arm-r",
+        "parentId": null,
+        "startJoint": "shoulder-r",
+        "endJoint": "elbow-r",
+        "length": 129.28,
+        "bind": {
+          "position": [
+            490.42,
+            313.26
+          ],
+          "rotation": 81.454,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "asset-canvas"
+      },
+      {
+        "id": "forearm-r",
+        "parentId": "upper-arm-r",
+        "startJoint": "elbow-r",
+        "endJoint": "wrist-r",
+        "length": 101.03,
+        "bind": {
+          "position": [
+            129.28,
+            0
+          ],
+          "rotation": 8.546,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "parent-bone-local"
+      },
+      {
+        "id": "thigh-l",
+        "parentId": null,
+        "startJoint": "hip-l",
+        "endJoint": "knee-l",
+        "length": 160.08,
+        "bind": {
+          "position": [
+            365,
+            540
+          ],
+          "rotation": 91.79,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "asset-canvas"
+      },
+      {
+        "id": "calf-l",
+        "parentId": "thigh-l",
+        "startJoint": "knee-l",
+        "endJoint": "ankle-l",
+        "length": 150.0,
+        "bind": {
+          "position": [
+            160.08,
+            0
+          ],
+          "rotation": -1.79,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "parent-bone-local"
+      },
+      {
+        "id": "thigh-r",
+        "parentId": null,
+        "startJoint": "hip-r",
+        "endJoint": "knee-r",
+        "length": 160.31,
+        "bind": {
+          "position": [
+            435,
+            540
+          ],
+          "rotation": 86.424,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "asset-canvas"
+      },
+      {
+        "id": "calf-r",
+        "parentId": "thigh-r",
+        "startJoint": "knee-r",
+        "endJoint": "ankle-r",
+        "length": 150.0,
+        "bind": {
+          "position": [
+            160.31,
+            0
+          ],
+          "rotation": 3.576,
+          "scale": [
+            1,
+            1
+          ],
+          "pivot": [
+            0,
+            0
+          ]
+        },
+        "bindSpace": "parent-bone-local"
+      }
+    ],
+    "boneAxis": "+x",
+    "bindUsage": "Reference geometry for renderer negotiation. Current pose modules are selected discretely and are not skinned to these bones."
+  },
+  "artworkReview": {
+    "status": "needs-human-art-review",
+    "evidence": [
+      "previews/joints-v2/female-stand.png",
+      "previews/joints-v2/female-raise.png",
+      "previews/joints-v2/female-elbow.png",
+      "previews/joints-v2/female-knee.png",
+      "previews/joints-v2/female-sit.png",
+      "previews/joints-v2/female-phone.png"
+    ],
+    "criteria": [
+      "shoulder-contour",
+      "elbow-folds",
+      "hip-contact",
+      "knee-folds",
+      "wrist-continuity",
+      "single-phone-grip"
+    ],
+    "technicalValidationIsArtApproval": false
+  },
+  "interaction": {
+    "phone": {
+      "instanceId": "phone-1",
+      "owner": "right-hand",
+      "rearPalm": "right-hand",
+      "phoneLayer": "phone-1",
+      "frontOcclusion": [
+        "thumb",
+        "fingers"
+      ],
+      "contentSlot": "screen",
+      "ownershipPolicy": "transfer-same-instance-on-release"
+    }
+  }
+}
