@@ -1,0 +1,374 @@
+{
+  "id": "char.male.separated-kit",
+  "name": "男主 · 独立部件原画",
+  "category": "characters",
+  "format": "png-atlas",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "layers": [
+    {
+      "id": "head",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        0.0,
+        0,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 0
+    },
+    {
+      "id": "hair-back",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        313.5,
+        0,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 1
+    },
+    {
+      "id": "hair-front",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        627.0,
+        0,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 2
+    },
+    {
+      "id": "face-calm",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        940.5,
+        0,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 3
+    },
+    {
+      "id": "torso",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        0.0,
+        418,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 4
+    },
+    {
+      "id": "upper-arm",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        313.5,
+        418,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 5
+    },
+    {
+      "id": "forearm",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        627.0,
+        418,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 6
+    },
+    {
+      "id": "hand",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        940.5,
+        418,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 7
+    },
+    {
+      "id": "thigh",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        0.0,
+        836,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 8
+    },
+    {
+      "id": "calf",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        313.5,
+        836,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 9
+    },
+    {
+      "id": "shoe",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        627.0,
+        836,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 10
+    },
+    {
+      "id": "face-sad",
+      "path": "assets/characters/male-separated.png",
+      "sourceRect": [
+        940.5,
+        836,
+        313.5,
+        418
+      ],
+      "pivot": [
+        156.75,
+        40
+      ],
+      "z": 11
+    }
+  ],
+  "anchors": [
+    {
+      "id": "head-root",
+      "layer": "head",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "hair-back-root",
+      "layer": "hair-back",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "hair-front-root",
+      "layer": "hair-front",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "face-calm-root",
+      "layer": "face-calm",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "torso-root",
+      "layer": "torso",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "upper-arm-root",
+      "layer": "upper-arm",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "forearm-root",
+      "layer": "forearm",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "hand-root",
+      "layer": "hand",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "thigh-root",
+      "layer": "thigh",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "calf-root",
+      "layer": "calf",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "shoe-root",
+      "layer": "shoe",
+      "position": [
+        156.75,
+        40
+      ]
+    },
+    {
+      "id": "face-sad-root",
+      "layer": "face-sad",
+      "position": [
+        156.75,
+        40
+      ]
+    }
+  ],
+  "states": [
+    "parts-sheet"
+  ],
+  "preview": {
+    "path": "assets/characters/male-separated.png"
+  },
+  "files": [
+    {
+      "path": "assets/characters/male-separated.png",
+      "sha256": "41dd09c83006665cf73e8722dd6e4d72675501b7e7c5e607133546193b2a2d45"
+    }
+  ],
+  "tags": [
+    "男主",
+    "拆件",
+    "头发",
+    "五官",
+    "手部",
+    "鞋"
+  ],
+  "view": "three-quarter",
+  "compatibleAssets": [
+    "char.male.olive.3q"
+  ],
+  "version": "0.1.0",
+  "status": "experimental",
+  "source": "generated-2026-12",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  },
+  "limitations": [
+    "图集部件已分离，完整组装与关节覆盖尚待校准",
+    "面部为独立表情组合层，眉眼嘴尚未分别拆件",
+    "未批准动画使用"
+  ],
+  "jointDefinitions": [
+    {
+      "id": "neck",
+      "parentPart": "torso",
+      "childPart": "head",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "shoulder",
+      "parentPart": "torso",
+      "childPart": "upper-arm",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "elbow",
+      "parentPart": "upper-arm",
+      "childPart": "forearm",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "wrist",
+      "parentPart": "forearm",
+      "childPart": "hand",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "hip",
+      "parentPart": "torso",
+      "childPart": "thigh",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "knee",
+      "parentPart": "thigh",
+      "childPart": "calf",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "ankle",
+      "parentPart": "calf",
+      "childPart": "shoe",
+      "status": "needs-calibration"
+    }
+  ]
+}

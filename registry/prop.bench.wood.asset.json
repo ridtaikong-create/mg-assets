@@ -1,0 +1,82 @@
+{
+  "id": "prop.bench.wood",
+  "name": "木质公园长椅",
+  "category": "furniture",
+  "format": "png-atlas",
+  "dimensions": [
+    384,
+    512
+  ],
+  "layers": [
+    {
+      "id": "art",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        768,
+        512,
+        384,
+        512
+      ],
+      "z": 0
+    }
+  ],
+  "anchors": [
+    {
+      "id": "seat-left",
+      "position": [
+        140,
+        290
+      ]
+    },
+    {
+      "id": "seat-right",
+      "position": [
+        250,
+        280
+      ]
+    },
+    {
+      "id": "ground",
+      "position": [
+        192,
+        405
+      ]
+    }
+  ],
+  "states": [
+    "empty"
+  ],
+  "preview": {
+    "path": "assets/characters/male-atlas.png",
+    "sourceRect": [
+      768,
+      512,
+      384,
+      512
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/characters/male-atlas.png",
+      "sha256": "5de7695dceebb9f2c435ac62fca7275da3da2474fe2162e4e87fc485cc28d160"
+    }
+  ],
+  "tags": [
+    "长椅",
+    "木材",
+    "坐姿"
+  ],
+  "view": "three-quarter",
+  "compatibleAssets": [],
+  "version": "0.1.0",
+  "status": "experimental",
+  "source": "generated-2026-12",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  }
+}

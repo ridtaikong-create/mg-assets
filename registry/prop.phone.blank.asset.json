@@ -1,0 +1,83 @@
+{
+  "id": "prop.phone.blank",
+  "name": "手机 · 空白内容槽",
+  "category": "props",
+  "format": "png-atlas",
+  "dimensions": [
+    384,
+    512
+  ],
+  "layers": [
+    {
+      "id": "art",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        1152,
+        512,
+        384,
+        512
+      ],
+      "z": 0
+    }
+  ],
+  "anchors": [
+    {
+      "id": "hand-grip",
+      "position": [
+        190,
+        280
+      ]
+    }
+  ],
+  "states": [
+    "blank-screen"
+  ],
+  "preview": {
+    "path": "assets/characters/male-atlas.png",
+    "sourceRect": [
+      1152,
+      512,
+      384,
+      512
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/characters/male-atlas.png",
+      "sha256": "5de7695dceebb9f2c435ac62fca7275da3da2474fe2162e4e87fc485cc28d160"
+    }
+  ],
+  "tags": [
+    "手机",
+    "动态内容"
+  ],
+  "view": "three-quarter",
+  "compatibleAssets": [],
+  "version": "0.1.0",
+  "status": "experimental",
+  "source": "generated-2026-12",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  },
+  "contentSlots": [
+    {
+      "id": "screen",
+      "bounds": [
+        138,
+        155,
+        110,
+        204
+      ],
+      "allowedContent": [
+        "text",
+        "chat"
+      ],
+      "maxLength": 120
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "id": "char.male.olive.3q",
+  "name": "男主 · 橄榄外套",
+  "category": "characters",
+  "format": "png-atlas",
+  "dimensions": [
+    600,
+    1000
+  ],
+  "layers": [
+    {
+      "id": "torso",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        384,
+        0,
+        384,
+        512
+      ],
+      "position": [
+        300,
+        300
+      ],
+      "pivot": [
+        192,
+        95
+      ],
+      "scale": 0.6,
+      "parent": null,
+      "z": 3,
+      "mirrored": false
+    },
+    {
+      "id": "head",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "pivot": [
+        180,
+        440
+      ],
+      "scale": 0.34,
+      "parent": "torso",
+      "z": 5,
+      "mirrored": false
+    },
+    {
+      "id": "upper-arm-l",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        768,
+        110,
+        384,
+        310
+      ],
+      "position": [
+        -90,
+        45
+      ],
+      "pivot": [
+        200,
+        0
+      ],
+      "scale": 0.4,
+      "parent": "torso",
+      "z": 1,
+      "mirrored": true
+    },
+    {
+      "id": "forearm-l",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        1152,
+        0,
+        384,
+        512
+      ],
+      "position": [
+        0,
+        123
+      ],
+      "pivot": [
+        200,
+        70
+      ],
+      "scale": 0.38,
+      "parent": "upper-arm-l",
+      "z": 2,
+      "mirrored": true
+    },
+    {
+      "id": "upper-arm-r",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        768,
+        110,
+        384,
+        310
+      ],
+      "position": [
+        90,
+        45
+      ],
+      "pivot": [
+        200,
+        0
+      ],
+      "scale": 0.4,
+      "parent": "torso",
+      "z": 6,
+      "mirrored": false
+    },
+    {
+      "id": "forearm-r",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        1152,
+        0,
+        384,
+        512
+      ],
+      "position": [
+        0,
+        123
+      ],
+      "pivot": [
+        200,
+        70
+      ],
+      "scale": 0.38,
+      "parent": "upper-arm-r",
+      "z": 7,
+      "mirrored": false
+    },
+    {
+      "id": "thigh-l",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        0,
+        590,
+        384,
+        370
+      ],
+      "position": [
+        -44,
+        205
+      ],
+      "pivot": [
+        195,
+        0
+      ],
+      "scale": 0.55,
+      "parent": "torso",
+      "z": 0,
+      "mirrored": true
+    },
+    {
+      "id": "calf-l",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        384,
+        580,
+        384,
+        444
+      ],
+      "position": [
+        0,
+        185
+      ],
+      "pivot": [
+        162,
+        0
+      ],
+      "scale": 0.48,
+      "parent": "thigh-l",
+      "z": 0,
+      "mirrored": true
+    },
+    {
+      "id": "thigh-r",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        0,
+        590,
+        384,
+        370
+      ],
+      "position": [
+        44,
+        205
+      ],
+      "pivot": [
+        195,
+        0
+      ],
+      "scale": 0.55,
+      "parent": "torso",
+      "z": 1,
+      "mirrored": false
+    },
+    {
+      "id": "calf-r",
+      "path": "assets/characters/male-atlas.png",
+      "sourceRect": [
+        384,
+        580,
+        384,
+        444
+      ],
+      "position": [
+        0,
+        185
+      ],
+      "pivot": [
+        162,
+        0
+      ],
+      "scale": 0.48,
+      "parent": "thigh-r",
+      "z": 1,
+      "mirrored": false
+    }
+  ],
+  "anchors": [
+    {
+      "id": "neck",
+      "layer": "torso",
+      "position": [
+        192,
+        95
+      ]
+    },
+    {
+      "id": "ground",
+      "position": [
+        300,
+        890
+      ]
+    },
+    {
+      "id": "pelvis",
+      "position": [
+        300,
+        505
+      ]
+    },
+    {
+      "id": "phone-grip",
+      "layer": "forearm-r",
+      "position": [
+        215,
+        365
+      ]
+    }
+  ],
+  "states": [
+    "neutral",
+    "arm-study"
+  ],
+  "preview": {
+    "path": "assets/characters/male-atlas.png",
+    "sourceRect": [
+      0,
+      0,
+      384,
+      512
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/characters/male-atlas.png",
+      "sha256": "5de7695dceebb9f2c435ac62fca7275da3da2474fe2162e4e87fc485cc28d160"
+    }
+  ],
+  "tags": [
+    "青年",
+    "男主",
+    "站立",
+    "关节实验"
+  ],
+  "view": "three-quarter",
+  "compatibleAssets": [
+    "scene.park.autumn",
+    "prop.bench.wood",
+    "prop.phone.blank"
+  ],
+  "version": "0.1.0",
+  "status": "experimental",
+  "source": "generated-2026-12",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  },
+  "limitations": [
+    "头发与五官合并",
+    "手与前臂合并",
+    "鞋与小腿合并",
+    "左右暂共用镜像美术",
+    "未验收自然骨长与关节缝隙"
+  ],
+  "animation": {
+    "duration": 2.4,
+    "tracks": [
+      {
+        "layer": "forearm-r",
+        "property": "rotation",
+        "keyframes": [
+          [
+            0,
+            0
+          ],
+          [
+            1.2,
+            -22
+          ],
+          [
+            2.4,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}

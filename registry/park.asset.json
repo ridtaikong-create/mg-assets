@@ -1,0 +1,81 @@
+{
+  "id": "scene.park.autumn",
+  "name": "秋日公园 · 开放空地",
+  "category": "scenes",
+  "format": "png",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "layers": [
+    {
+      "id": "background",
+      "path": "assets/scenes/park.png",
+      "z": 0
+    }
+  ],
+  "anchors": [
+    {
+      "id": "ground-center",
+      "position": [
+        836,
+        790
+      ]
+    }
+  ],
+  "states": [
+    "diffuse-afternoon"
+  ],
+  "preview": {
+    "path": "assets/scenes/park.png"
+  },
+  "files": [
+    {
+      "path": "assets/scenes/park.png",
+      "sha256": "57500bf72347a52ed9cf61c34f1cf351c8219285459aba33efbcd093f55f1939"
+    }
+  ],
+  "tags": [
+    "公园",
+    "秋天",
+    "城市",
+    "道路"
+  ],
+  "view": "three-quarter",
+  "compatibleAssets": [],
+  "version": "0.1.0",
+  "status": "experimental",
+  "source": "generated-2026-12",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  },
+  "cropRegions": [
+    {
+      "id": "wide",
+      "rect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "center",
+      "rect": [
+        350,
+        250,
+        1000,
+        562
+      ]
+    }
+  ],
+  "limitations": [
+    "背景植被与地面尚未分层",
+    "仅支持原图内裁切"
+  ]
+}
