@@ -1,0 +1,56 @@
+{
+  "id": "env.sunlight.soft",
+  "name": "柔和日光 · 独立叠加",
+  "category": "environment",
+  "format": "svg",
+  "dimensions": [
+    1600,
+    900
+  ],
+  "layers": [
+    {
+      "id": "rays",
+      "path": "assets/environment/sunlight.svg",
+      "z": 100
+    }
+  ],
+  "anchors": [],
+  "states": [
+    "off",
+    "soft"
+  ],
+  "preview": {
+    "path": "assets/environment/sunlight.svg"
+  },
+  "files": [
+    {
+      "path": "assets/environment/sunlight.svg",
+      "sha256": "275e17d2aab036e9503eb717856f53210a33bc4b7d5bdac4a4cd89b17dbf2ac2"
+    }
+  ],
+  "tags": [
+    "阳光",
+    "暖光",
+    "叠加"
+  ],
+  "view": "screen-space",
+  "compatibleAssets": [],
+  "version": "0.1.0",
+  "status": "experimental",
+  "source": "project-original",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  },
+  "parameters": {
+    "opacity": {
+      "min": 0,
+      "max": 1,
+      "default": 0.35
+    }
+  }
+}

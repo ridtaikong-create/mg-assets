@@ -1,6 +1,6 @@
 # mg-assets
 
-独立 MG 动画美术与动画素材库。当前版本 0.1.0，协议草案 0.1.0。
+独立 MG 动画美术与动画素材库。基础协议 0.1.0，人物姿态扩展 0.2.0-draft.1。
 
 本库负责资产、状态、图层、锚点及预览。mg-director 与 mg-renderer 的适配尚待双方确认。
 
@@ -21,6 +21,9 @@ python3 -m http.server 3000 --bind 0.0.0.0
 - [美术规范](docs/art-direction.md)
 - [资产协议](docs/protocol.md)
 - [来源与授权](docs/licenses.md)
+- [男女主关节重绘与美术验收](docs/joint-redesign.md)
+- [渲染器对接提案](docs/renderer-handoff/joints-0.2.md)
+- [女主资产说明](docs/female-character.md)
 - [扩充计划](docs/roadmap.md)
 
 ## 固定版本引用
@@ -30,3 +33,5 @@ python3 -m http.server 3000 --bind 0.0.0.0
 ## 更新
 
 新增资产源文件和 manifest，运行 catalog 与 validate，检查图鉴后提交 PR。破坏性协议变更提升主版本并保留迁移说明。所有文件变更都会更新 SHA-256。禁止覆盖已发布版本中的文件后继续沿用相同版本。
+
+人物实际装配审阅入口为 `rig-review.html`，包括男女主各六种姿态。旧版身体组装已标记 withdrawn，读取资产时必须检查 status 与 productionUse。V2 是待美术审阅的离散姿态素材，不可宣称已经完成任意角度网格变形。

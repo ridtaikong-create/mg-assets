@@ -1,0 +1,494 @@
+{
+  "id": "char.female.separated-kit",
+  "name": "女主 · 独立部件原画",
+  "category": "characters",
+  "format": "png-atlas",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "layers": [
+    {
+      "id": "head-base",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        0.0,
+        0.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        160,
+        380
+      ],
+      "z": 0,
+      "view": "front"
+    },
+    {
+      "id": "hair-back",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        313.5,
+        0.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        156,
+        290
+      ],
+      "z": 1,
+      "view": "front"
+    },
+    {
+      "id": "hair-front",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        627.0,
+        0.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        156,
+        290
+      ],
+      "z": 2,
+      "view": "front"
+    },
+    {
+      "id": "torso",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        940.5,
+        0.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        156,
+        45
+      ],
+      "z": 3,
+      "view": "front"
+    },
+    {
+      "id": "upper-arm",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        0.0,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "z": 4,
+      "view": "three-quarter"
+    },
+    {
+      "id": "forearm",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        313.5,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "z": 5,
+      "view": "three-quarter"
+    },
+    {
+      "id": "hand",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        627.0,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        150,
+        45
+      ],
+      "z": 6,
+      "view": "three-quarter"
+    },
+    {
+      "id": "thigh",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        940.5,
+        418.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        160,
+        25
+      ],
+      "z": 7,
+      "view": "three-quarter"
+    },
+    {
+      "id": "calf",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        0.0,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        150,
+        40
+      ],
+      "z": 8,
+      "view": "three-quarter"
+    },
+    {
+      "id": "shoe",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        313.5,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        190,
+        160
+      ],
+      "z": 9,
+      "view": "three-quarter"
+    },
+    {
+      "id": "head-calm",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        627.0,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        160,
+        390
+      ],
+      "z": 10,
+      "view": "three-quarter"
+    },
+    {
+      "id": "head-sad",
+      "path": "assets/characters/female-atlas.png",
+      "sourceRect": [
+        940.5,
+        836.0,
+        313.5,
+        418.0
+      ],
+      "pivot": [
+        160,
+        390
+      ],
+      "z": 11,
+      "view": "three-quarter"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "head-base.neck",
+      "layer": "head-base",
+      "position": [
+        160,
+        380
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hair-back.head-fit",
+      "layer": "hair-back",
+      "position": [
+        156,
+        290
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hair-front.head-fit",
+      "layer": "hair-front",
+      "position": [
+        156,
+        290
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.neck",
+      "layer": "torso",
+      "position": [
+        156,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.shoulder-left",
+      "layer": "torso",
+      "position": [
+        35,
+        85
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.shoulder-right",
+      "layer": "torso",
+      "position": [
+        275,
+        85
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "torso.hip",
+      "layer": "torso",
+      "position": [
+        156,
+        355
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "upper-arm.shoulder",
+      "layer": "upper-arm",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "upper-arm.elbow",
+      "layer": "upper-arm",
+      "position": [
+        150,
+        375
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "forearm.elbow",
+      "layer": "forearm",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "forearm.wrist",
+      "layer": "forearm",
+      "position": [
+        150,
+        350
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hand.wrist",
+      "layer": "hand",
+      "position": [
+        150,
+        45
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "hand.grip",
+      "layer": "hand",
+      "position": [
+        165,
+        200
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "thigh.hip",
+      "layer": "thigh",
+      "position": [
+        160,
+        25
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "thigh.knee",
+      "layer": "thigh",
+      "position": [
+        160,
+        345
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "calf.knee",
+      "layer": "calf",
+      "position": [
+        150,
+        40
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "calf.ankle",
+      "layer": "calf",
+      "position": [
+        150,
+        356
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "shoe.ankle",
+      "layer": "shoe",
+      "position": [
+        190,
+        160
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "shoe.ground",
+      "layer": "shoe",
+      "position": [
+        180,
+        300
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "head-calm.neck",
+      "layer": "head-calm",
+      "position": [
+        160,
+        390
+      ],
+      "precision": "visual-estimate"
+    },
+    {
+      "id": "head-sad.neck",
+      "layer": "head-sad",
+      "position": [
+        160,
+        390
+      ],
+      "precision": "visual-estimate"
+    }
+  ],
+  "states": [
+    "parts-sheet"
+  ],
+  "preview": {
+    "path": "assets/characters/female-atlas.png"
+  },
+  "files": [
+    {
+      "path": "assets/characters/female-atlas.png",
+      "sha256": "3208076c75d9880c4e2e8c7cc66564ded7413d354d99b93ebb11bf24c41ebef4"
+    }
+  ],
+  "tags": [
+    "女主",
+    "拆件",
+    "盘发",
+    "手部",
+    "鞋",
+    "表情"
+  ],
+  "view": "mixed-front-and-three-quarter",
+  "compatibleAssets": [
+    "char.female.terracotta.3q"
+  ],
+  "version": "0.1.0",
+  "status": "reference-only",
+  "source": "generated-female-2026-12-03",
+  "license": {
+    "publicDistribution": "pending",
+    "record": "docs/licenses.md"
+  },
+  "rendererCapabilities": {
+    "layerTransforms": "pending",
+    "skeletalAnimation": "pending"
+  },
+  "limitations": [
+    "部件基底与完整头部视角不同，须按观察视角选用",
+    "头发分层覆盖与完整组装待校准",
+    "眉眼嘴尚未分别拆件"
+  ],
+  "jointDefinitions": [
+    {
+      "id": "neck",
+      "parentPart": "torso",
+      "childPart": "head-base",
+      "parentAnchor": "torso.neck",
+      "childAnchor": "head-base.neck",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "shoulder",
+      "parentPart": "torso",
+      "childPart": "upper-arm",
+      "parentAnchor": "torso.shoulder-right",
+      "childAnchor": "upper-arm.shoulder",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "elbow",
+      "parentPart": "upper-arm",
+      "childPart": "forearm",
+      "parentAnchor": "upper-arm.elbow",
+      "childAnchor": "forearm.elbow",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "wrist",
+      "parentPart": "forearm",
+      "childPart": "hand",
+      "parentAnchor": "forearm.wrist",
+      "childAnchor": "hand.wrist",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "hip",
+      "parentPart": "torso",
+      "childPart": "thigh",
+      "parentAnchor": "torso.hip",
+      "childAnchor": "thigh.hip",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "knee",
+      "parentPart": "thigh",
+      "childPart": "calf",
+      "parentAnchor": "thigh.knee",
+      "childAnchor": "calf.knee",
+      "status": "needs-calibration"
+    },
+    {
+      "id": "ankle",
+      "parentPart": "calf",
+      "childPart": "shoe",
+      "parentAnchor": "calf.ankle",
+      "childAnchor": "shoe.ankle",
+      "status": "needs-calibration"
+    }
+  ],
+  "productionUse": "blocked"
+}

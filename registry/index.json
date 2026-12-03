@@ -1,0 +1,197 @@
+{
+  "protocolVersion": "0.1.0",
+  "assets": [
+    {
+      "id": "char.female.separated-kit",
+      "name": "女主 · 独立部件原画",
+      "category": "characters",
+      "tags": [
+        "女主",
+        "拆件",
+        "盘发",
+        "手部",
+        "鞋",
+        "表情"
+      ],
+      "preview": {
+        "path": "assets/characters/female-atlas.png"
+      },
+      "status": "reference-only",
+      "manifest": "registry/female-kit.asset.json"
+    },
+    {
+      "id": "char.female.joint-redesign.v2",
+      "name": "女主 · 关节重绘与专用姿态",
+      "category": "characters",
+      "tags": [
+        "女主",
+        "关节重绘",
+        "抬手",
+        "屈肘",
+        "屈膝",
+        "坐姿",
+        "手机"
+      ],
+      "preview": {
+        "path": "previews/joints-v2/female-stand.png"
+      },
+      "status": "art-review",
+      "manifest": "registry/female-v2.asset.json"
+    },
+    {
+      "id": "char.female.terracotta.3q",
+      "name": "女主 · 赭橙开衫",
+      "category": "characters",
+      "tags": [
+        "女主",
+        "盘发",
+        "针织开衫",
+        "站立",
+        "平静",
+        "低落"
+      ],
+      "preview": {
+        "path": "assets/characters/female-atlas.png",
+        "sourceRect": [
+          627.0,
+          836.0,
+          313.5,
+          418.0
+        ]
+      },
+      "status": "withdrawn",
+      "manifest": "registry/female.asset.json"
+    },
+    {
+      "id": "env.sunlight.soft",
+      "name": "柔和日光 · 独立叠加",
+      "category": "environment",
+      "tags": [
+        "阳光",
+        "暖光",
+        "叠加"
+      ],
+      "preview": {
+        "path": "assets/environment/sunlight.svg"
+      },
+      "status": "experimental",
+      "manifest": "registry/light.asset.json"
+    },
+    {
+      "id": "char.male.separated-kit",
+      "name": "男主 · 独立部件原画",
+      "category": "characters",
+      "tags": [
+        "男主",
+        "拆件",
+        "头发",
+        "五官",
+        "手部",
+        "鞋"
+      ],
+      "preview": {
+        "path": "assets/characters/male-separated.png"
+      },
+      "status": "reference-only",
+      "manifest": "registry/male-kit.asset.json"
+    },
+    {
+      "id": "char.male.joint-redesign.v2",
+      "name": "男主 · 关节重绘与专用姿态",
+      "category": "characters",
+      "tags": [
+        "男主",
+        "关节重绘",
+        "抬手",
+        "屈肘",
+        "屈膝",
+        "坐姿",
+        "手机"
+      ],
+      "preview": {
+        "path": "previews/joints-v2/male-stand.png"
+      },
+      "status": "art-review",
+      "manifest": "registry/male-v2.asset.json"
+    },
+    {
+      "id": "char.male.olive.3q",
+      "name": "男主 · 橄榄外套",
+      "category": "characters",
+      "tags": [
+        "青年",
+        "男主",
+        "站立",
+        "关节实验"
+      ],
+      "preview": {
+        "path": "assets/characters/male-atlas.png",
+        "sourceRect": [
+          0,
+          0,
+          384,
+          512
+        ]
+      },
+      "status": "withdrawn",
+      "manifest": "registry/male.asset.json"
+    },
+    {
+      "id": "scene.park.autumn",
+      "name": "秋日公园 · 开放空地",
+      "category": "scenes",
+      "tags": [
+        "公园",
+        "秋天",
+        "城市",
+        "道路"
+      ],
+      "preview": {
+        "path": "assets/scenes/park.png"
+      },
+      "status": "experimental",
+      "manifest": "registry/park.asset.json"
+    },
+    {
+      "id": "prop.bench.wood",
+      "name": "木质公园长椅",
+      "category": "furniture",
+      "tags": [
+        "长椅",
+        "木材",
+        "坐姿"
+      ],
+      "preview": {
+        "path": "assets/characters/male-atlas.png",
+        "sourceRect": [
+          768,
+          512,
+          384,
+          512
+        ]
+      },
+      "status": "experimental",
+      "manifest": "registry/prop.bench.wood.asset.json"
+    },
+    {
+      "id": "prop.phone.blank",
+      "name": "手机 · 空白内容槽",
+      "category": "props",
+      "tags": [
+        "手机",
+        "动态内容"
+      ],
+      "preview": {
+        "path": "assets/characters/male-atlas.png",
+        "sourceRect": [
+          1152,
+          512,
+          384,
+          512
+        ]
+      },
+      "status": "experimental",
+      "manifest": "registry/prop.phone.blank.asset.json"
+    }
+  ]
+}
